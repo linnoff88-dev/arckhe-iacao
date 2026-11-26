@@ -1,4 +1,4 @@
-﻿# ðŸŽ® IAÃ§Ã£o
+ï»¿# ê°Å¸Å½Â® IAêÂ§êÂ£o
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-> **IA + AÃ§Ã£o** â€” Um RPG educacional onde a InteligÃªncia Artificial Ã© sua aliada estratÃ©gica
+> **IA + AêÂ§êÂ£o** ê¢â¬â Um RPG educacional onde a InteligêÂªncia Artificial êÂ© sua aliada estratêÂ©gica
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![Godot](https://img.shields.io/badge/engine-Godot%204.x-blue)
@@ -14,38 +14,38 @@
 
 ---
 
-## ðŸŽ¯ Sobre o Projeto
+## ê°Å¸Å½Â¯ Sobre o Projeto
 
-**IAÃ§Ã£o** Ã© um RPG educacional inovador para crianÃ§as e adolescentes (9-15 anos) que combina a diversÃ£o de games comerciais com aprendizado real de competÃªncias do sÃ©culo XXI.
+**IAêÂ§êÂ£o** êÂ© um RPG educacional inovador para crianêÂ§as e adolescentes (9-15 anos) que combina a diversêÂ£o de games comerciais com aprendizado real de competêÂªncias do sêÂ©culo XXI.
 
-### O que torna o IAÃ§Ã£o diferente?
+### O que torna o IAêÂ§êÂ£o diferente?
 
-- ðŸ¤– **IA como recurso estratÃ©gico** â€” NÃ£o Ã© um chat aberto, Ã© uma habilidade especial que custa energia
-- ðŸ“Š **ProgressÃ£o por competÃªncias** â€” Sem XP vazio, evoluÃ§Ã£o baseada em decisÃµes reais
-- ðŸŽ¨ **CriaÃ§Ã£o, nÃ£o consumo** â€” Jogadores criam soluÃ§Ãµes, projetos e apresentaÃ§Ãµes
-- ðŸ“ **AvaliaÃ§Ã£o invisÃ­vel** â€” Sem provas, anÃ¡lise contÃ­nua de decisÃµes
-- ðŸŽ­ **Narrativa envolvente** â€” Mundo rico com consequÃªncias para cada escolha
+- ê°Å¸Â¤â **IA como recurso estratêÂ©gico** ê¢â¬â NêÂ£o êÂ© um chat aberto, êÂ© uma habilidade especial que custa energia
+- ê°Å¸âÅ  **ProgressêÂ£o por competêÂªncias** ê¢â¬â Sem XP vazio, evoluêÂ§êÂ£o baseada em decisêÂµes reais
+- ê°Å¸Å½Â¨ **CriaêÂ§êÂ£o, nêÂ£o consumo** ê¢â¬â Jogadores criam soluêÂ§êÂµes, projetos e apresentaêÂ§êÂµes
+- ê°Å¸âÂ **AvaliaêÂ§êÂ£o invisêÂ­vel** ê¢â¬â Sem provas, anêÂ¡lise contêÂ­nua de decisêÂµes
+- ê°Å¸Å½Â­ **Narrativa envolvente** ê¢â¬â Mundo rico com consequêÂªncias para cada escolha
 
 ---
 
-## ðŸŒ O Mundo de Nova Aurora
+## ê°Å¸ÅÂ O Mundo de Nova Aurora
 
-VocÃª Ã© um jovem que descobre ser um **Catalisador** â€” alguÃ©m com a rara habilidade de se conectar ao Fluxo e despertar uma IA mentora chamada **ARIA**. Em um mundo cheio de problemas sociais e ambientais, vocÃª usa criatividade, pensamento crÃ­tico e colaboraÃ§Ã£o para ajudar comunidades.
+VocêÂª êÂ© um jovem que descobre ser um **Catalisador** ê¢â¬â alguêÂ©m com a rara habilidade de se conectar ao Fluxo e despertar uma IA mentora chamada **ARIA**. Em um mundo cheio de problemas sociais e ambientais, vocêÂª usa criatividade, pensamento crêÂ­tico e colaboraêÂ§êÂ£o para ajudar comunidades.
 
-### As 6 CompetÃªncias
+### As 6 CompetêÂªncias
 
-| CompetÃªncia | DescriÃ§Ã£o |
+| CompetêÂªncia | DescriêÂ§êÂ£o |
 |-------------|-----------|
-| ðŸŽ¨ Criatividade | Gerar ideias originais e conexÃµes inusitadas |
-| ðŸ§  Pensamento CrÃ­tico | Analisar informaÃ§Ãµes e questionar |
-| ðŸ’¬ ComunicaÃ§Ã£o | Expressar ideias e ouvir ativamente |
-| ðŸ”¢ LÃ³gica | RaciocÃ­nio estruturado e resoluÃ§Ã£o de problemas |
-| ðŸ›¡ï¸ Ã‰tica Digital | Uso responsÃ¡vel de tecnologia e IA |
-| ðŸ¤ ColaboraÃ§Ã£o | Trabalhar efetivamente com outros |
+| ê°Å¸Å½Â¨ Criatividade | Gerar ideias originais e conexêÂµes inusitadas |
+| ê°Å¸Â§Â  Pensamento CrêÂ­tico | Analisar informaêÂ§êÂµes e questionar |
+| ê°Å¸âÂ¬ ComunicaêÂ§êÂ£o | Expressar ideias e ouvir ativamente |
+| ê°Å¸âÂ¢ LêÂ³gica | RaciocêÂ­nio estruturado e resoluêÂ§êÂ£o de problemas |
+| ê°Å¸âºÂ¡ê¯Â¸Â êâ°tica Digital | Uso responsêÂ¡vel de tecnologia e IA |
+| ê°Å¸Â¤Â ColaboraêÂ§êÂ£o | Trabalhar efetivamente com outros |
 
 ---
 
-## ðŸ› ï¸ Tech Stack
+## ê°Å¸âºÂ ê¯Â¸Â Tech Stack
 
 | Componente | Tecnologia |
 |------------|------------|
@@ -58,41 +58,41 @@ VocÃª Ã© um jovem que descobre ser um **Catalisador** â€” alguÃ©m com
 
 ---
 
-## ðŸ“ Estrutura do Projeto
+## ê°Å¸âÂ Estrutura do Projeto
 
 ```
 iacao/
-â”œâ”€â”€ apps/
-â”‚   â”œâ”€â”€ game/          # Cliente Godot
-â”‚   â”œâ”€â”€ api/           # Backend API
-â”‚   â””â”€â”€ dashboard/     # Dashboard do Educador
-â”œâ”€â”€ packages/
-â”‚   â””â”€â”€ shared/        # Tipos compartilhados
-â”œâ”€â”€ infrastructure/    # Terraform/Docker
-â””â”€â”€ docs/              # DocumentaÃ§Ã£o
-    â”œâ”€â”€ brief.md       # Project Brief
-    â”œâ”€â”€ prd.md         # Product Requirements
-    â”œâ”€â”€ architecture.md
-    â””â”€â”€ game-design/
-        â”œâ”€â”€ narrative.md
-        â”œâ”€â”€ mechanics.md
-        â””â”€â”€ ai-system.md
+ê¢âÅê¢ââ¬ê¢ââ¬ apps/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ game/          # Cliente Godot
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ api/           # Backend API
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ dashboard/     # Dashboard do Educador
+ê¢âÅê¢ââ¬ê¢ââ¬ packages/
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ shared/        # Tipos compartilhados
+ê¢âÅê¢ââ¬ê¢ââ¬ infrastructure/    # Terraform/Docker
+ê¢ââê¢ââ¬ê¢ââ¬ docs/              # DocumentaêÂ§êÂ£o
+    ê¢âÅê¢ââ¬ê¢ââ¬ brief.md       # Project Brief
+    ê¢âÅê¢ââ¬ê¢ââ¬ prd.md         # Product Requirements
+    ê¢âÅê¢ââ¬ê¢ââ¬ architecture.md
+    ê¢ââê¢ââ¬ê¢ââ¬ game-design/
+        ê¢âÅê¢ââ¬ê¢ââ¬ narrative.md
+        ê¢âÅê¢ââ¬ê¢ââ¬ mechanics.md
+        ê¢ââê¢ââ¬ê¢ââ¬ ai-system.md
 ```
 
 ---
 
-## ðŸš€ Getting Started
+## ê°Å¸Å¡â¬ Getting Started
 
-*(Em construÃ§Ã£o)*
+*(Em construêÂ§êÂ£o)*
 
 ```bash
-# Clone o repositÃ³rio
+# Clone o repositêÂ³rio
 git clone https://github.com/inematds/IAcao.git
 
-# Entre no diretÃ³rio
+# Entre no diretêÂ³rio
 cd IAcao
 
-# Instale dependÃªncias (quando disponÃ­vel)
+# Instale dependêÂªncias (quando disponêÂ­vel)
 pnpm install
 
 # Rode em desenvolvimento
@@ -101,22 +101,22 @@ pnpm dev
 
 ---
 
-## ðŸ“– DocumentaÃ§Ã£o
+## ê°Å¸ââ DocumentaêÂ§êÂ£o
 
-- [Project Brief](docs/brief.md) â€” VisÃ£o geral e objetivos
-- [PRD](docs/prd.md) â€” Requisitos detalhados e user stories
-- [Arquitetura](docs/architecture.md) â€” Design tÃ©cnico
-- [Narrativa](docs/game-design/narrative.md) â€” HistÃ³ria e personagens
-- [MecÃ¢nicas](docs/game-design/mechanics.md) â€” Sistemas de jogo
-- [Sistema de IA](docs/game-design/ai-system.md) â€” Como ARIA funciona
+- [Project Brief](docs/brief.md) ê¢â¬â VisêÂ£o geral e objetivos
+- [PRD](docs/prd.md) ê¢â¬â Requisitos detalhados e user stories
+- [Arquitetura](docs/architecture.md) ê¢â¬â Design têÂ©cnico
+- [Narrativa](docs/game-design/narrative.md) ê¢â¬â HistêÂ³ria e personagens
+- [MecêÂ¢nicas](docs/game-design/mechanics.md) ê¢â¬â Sistemas de jogo
+- [Sistema de IA](docs/game-design/ai-system.md) ê¢â¬â Como ARIA funciona
 
 ---
 
-## ðŸŽ¯ Roadmap
+## ê°Å¸Å½Â¯ Roadmap
 
-- [x] DocumentaÃ§Ã£o inicial (Brief, PRD, Arquitetura)
-- [x] Design de narrativa e mecÃ¢nicas
-- [x] EspecificaÃ§Ã£o do sistema de IA
+- [x] DocumentaêÂ§êÂ£o inicial (Brief, PRD, Arquitetura)
+- [x] Design de narrativa e mecêÂ¢nicas
+- [x] EspecificaêÂ§êÂ£o do sistema de IA
 - [ ] Epic 1: Foundation & Core Infrastructure
 - [ ] Epic 2: World & Navigation
 - [ ] Epic 3: Dialogue & Choice System
@@ -129,19 +129,19 @@ pnpm dev
 
 ---
 
-## ðŸ‘¥ Contribuindo
+## ê°Å¸âÂ¥ Contribuindo
 
-*(Em construÃ§Ã£o)*
+*(Em construêÂ§êÂ£o)*
 
 ---
 
-## ðŸ“„ LicenÃ§a
+## ê°Å¸ââ LicenêÂ§a
 
 *(A definir)*
 
 ---
 
-## ðŸ“ž Contato
+## ê°Å¸âÅ¾ Contato
 
 - Email: inematds@gmail.com
 - GitHub: [@inematds](https://github.com/inematds)

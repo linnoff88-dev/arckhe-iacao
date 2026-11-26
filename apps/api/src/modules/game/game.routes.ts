@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Game Routes
+// IAçêo API - Game Routes
 // ===========================================
 
 import { Router, Request, Response } from 'express';

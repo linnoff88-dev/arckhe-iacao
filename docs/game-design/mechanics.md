@@ -1,6 +1,6 @@
-# IAção - Game Mechanics & Progression Design
+# IAçêo - Game Mechanics & Progression Design
 
-> **Versão:** 1.0
+> **Versêo:** 1.0
 > **Data:** 2025-12-27
 > **Status:** Draft
 
@@ -8,7 +8,7 @@
 
 ## 1. Core Loop
 
-O loop principal do IAção é projetado para criar um ciclo virtuoso de **exploração → descoberta → criação → impacto**.
+O loop principal do IAçêo é projetado para criar um ciclo virtuoso de **exploraçêo → descoberta → criaçêo → impacto**.
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -27,13 +27,13 @@ O loop principal do IAção é projetado para criar um ciclo virtuoso de **explo
 
 ### Fases do Loop
 
-| Fase | Descrição | Exemplo |
+| Fase | Descriçêo | Exemplo |
 |------|-----------|---------|
 | **EXPLORAR** | Navegar pelo mundo, interagir com ambiente | Andar pela Vila, conversar com NPCs |
 | **DESCOBRIR** | Encontrar problemas, entender contexto | Descobrir que a comunidade está dividida |
 | **CRIAR** | Desenvolver soluções usando ferramentas e ARIA | Planejar uma festa para unir as pessoas |
-| **IMPACTAR** | Implementar solução, ver consequências | A festa acontece, relacionamentos mudam |
-| **EVOLUIR** | Ganhar competências, desbloquear habilidades | +15 Comunicação, desbloqueia "Persuasão" |
+| **IMPACTAR** | Implementar soluçêo, ver consequências | A festa acontece, relacionamentos mudam |
+| **EVOLUIR** | Ganhar competências, desbloquear habilidades | +15 Comunicaçêo, desbloqueia "Persuasêo" |
 
 ---
 
@@ -41,20 +41,20 @@ O loop principal do IAção é projetado para criar um ciclo virtuoso de **explo
 
 ### 2.1 As Seis Competências
 
-| Competência | Ícone | Descrição | Como Desenvolver |
+| Competência | Ícone | Descriçêo | Como Desenvolver |
 |-------------|-------|-----------|------------------|
 | **Criatividade** | 🎨 | Capacidade de gerar ideias originais e conexões inusitadas | Criar soluções inovadoras, combinar elementos de formas novas |
 | **Pensamento Crítico** | 🧠 | Analisar informações, questionar, avaliar evidências | Fazer perguntas certas, identificar falácias, considerar perspectivas |
-| **Comunicação** | 💬 | Expressar ideias claramente, ouvir ativamente | Diálogos bem-sucedidos, pitches convincentes, mediar conflitos |
-| **Lógica** | 🔢 | Raciocínio estruturado, resolução de problemas | Resolver puzzles, planejar sequências, otimizar recursos |
+| **Comunicaçêo** | 💬 | Expressar ideias claramente, ouvir ativamente | Diálogos bem-sucedidos, pitches convincentes, mediar conflitos |
+| **Lógica** | 🔢 | Raciocínio estruturado, resoluçêo de problemas | Resolver puzzles, planejar sequências, otimizar recursos |
 | **Ética Digital** | 🛡️ | Uso responsável de tecnologia e IA | Escolhas éticas sobre uso de ARIA, privacidade, consequências |
-| **Colaboração** | 🤝 | Trabalhar efetivamente com outros | Missões em grupo, delegar, aceitar ajuda |
+| **Colaboraçêo** | 🤝 | Trabalhar efetivamente com outros | Missões em grupo, delegar, aceitar ajuda |
 
-### 2.2 Níveis e Progressão
+### 2.2 Níveis e Progressêo
 
 Cada competência vai de **0 a 100**, dividida em 5 tiers:
 
-| Tier | Range | Nome | Descrição |
+| Tier | Range | Nome | Descriçêo |
 |------|-------|------|-----------|
 | 1 | 0-19 | Iniciante | Primeiros passos, descobrindo a competência |
 | 2 | 20-39 | Aprendiz | Entendendo conceitos básicos |
@@ -62,31 +62,31 @@ Cada competência vai de **0 a 100**, dividida em 5 tiers:
 | 4 | 60-79 | Proficiente | Demonstrando maestria |
 | 5 | 80-100 | Mestre | Inspirando outros, transcendendo |
 
-### 2.3 Como Competências São Avaliadas
+### 2.3 Como Competências Sêo Avaliadas
 
-**Princípio:** O jogador nunca "estuda" para ganhar pontos. A avaliação é invisível, baseada em ações reais.
+**Princípio:** O jogador nunca "estuda" para ganhar pontos. A avaliaçêo é invisível, baseada em ações reais.
 
-#### Gatilhos de Avaliação
+#### Gatilhos de Avaliaçêo
 
-| Ação do Jogador | Competências Avaliadas | Como É Medido |
+| Açêo do Jogador | Competências Avaliadas | Como É Medido |
 |-----------------|------------------------|---------------|
 | **Escolha em diálogo** | Varia por escolha | Tags nas opções de diálogo |
-| **Criar um projeto** | Criatividade, Comunicação | IA avalia originalidade e clareza |
-| **Fazer pitch** | Comunicação, Lógica | Sucesso do pitch, reação do NPC |
+| **Criar um projeto** | Criatividade, Comunicaçêo | IA avalia originalidade e clareza |
+| **Fazer pitch** | Comunicaçêo, Lógica | Sucesso do pitch, reaçêo do NPC |
 | **Usar ARIA estrategicamente** | Ética Digital, Lógica | Quando usou, para quê |
 | **Resolver puzzle** | Lógica, Pensamento Crítico | Eficiência, tentativas |
 | **Ajudar NPC** | Varia | Tipo de ajuda, impacto |
-| **Missão em grupo (futuro)** | Colaboração | Participação, coordenação |
+| **Missêo em grupo (futuro)** | Colaboraçêo | Participaçêo, coordenaçêo |
 
 #### Algoritmo de Scoring (Simplificado)
 
 ```
-Para cada ação avaliada:
+Para cada açêo avaliada:
   1. Identificar competências afetadas (tags)
   2. Calcular score base (1-10) baseado em qualidade
   3. Aplicar multiplicadores:
-     - Dificuldade da situação (1.0 - 2.0)
-     - Consistência (bônus se padrão positivo)
+     - Dificuldade da situaçêo (1.0 - 2.0)
+     - Consistência (bônus se padrêo positivo)
      - Novidade (bônus primeira vez)
   4. Converter para delta de competência:
      - Score 1-3: +1 ponto
@@ -104,30 +104,30 @@ Cada competência desbloqueia habilidades específicas em certos níveis:
 
 | Nível | Habilidade | Efeito |
 |-------|------------|--------|
-| 10 | Improviso | Nova opção de diálogo: improvisar soluções |
+| 10 | Improviso | Nova opçêo de diálogo: improvisar soluções |
 | 25 | Combinador | Pode combinar ideias salvas para criar novas |
-| 40 | Visão Artística | Acesso a ferramentas de customização avançadas |
-| 60 | Inspiração | Bônus ao criar projetos |
+| 40 | Visêo Artística | Acesso a ferramentas de customizaçêo avançadas |
+| 60 | Inspiraçêo | Bônus ao criar projetos |
 | 80 | Musa | Pode "inspirar" NPCs a terem ideias |
 
 #### Pensamento Crítico
 
 | Nível | Habilidade | Efeito |
 |-------|------------|--------|
-| 10 | Pergunta Certa | Nova opção de diálogo: questionar afirmações |
+| 10 | Pergunta Certa | Nova opçêo de diálogo: questionar afirmações |
 | 25 | Análise | Ver "stats" ocultas de situações |
 | 40 | Ceticismo Saudável | Detecta quando NPCs mentem |
 | 60 | Síntese | Resume automaticamente informações longas |
-| 80 | Desconstrução | Pode "desmontar" argumentos em debates |
+| 80 | Desconstruçêo | Pode "desmontar" argumentos em debates |
 
-#### Comunicação
+#### Comunicaçêo
 
 | Nível | Habilidade | Efeito |
 |-------|------------|--------|
-| 10 | Clareza | Pitches têm bônus de compreensão |
+| 10 | Clareza | Pitches têm bônus de compreensêo |
 | 25 | Empatia | Entende "humor" dos NPCs |
-| 40 | Persuasão | Novas opções de convencimento |
-| 60 | Oratória | Pitches em grupo são mais efetivos |
+| 40 | Persuasêo | Novas opções de convencimento |
+| 60 | Oratória | Pitches em grupo sêo mais efetivos |
 | 80 | Inspirador | Pode motivar NPCs desmotivados |
 
 #### Lógica
@@ -136,7 +136,7 @@ Cada competência desbloqueia habilidades específicas em certos níveis:
 |-------|------------|--------|
 | 10 | Sequenciador | Dicas visuais em puzzles |
 | 25 | Otimizador | Mostra caminhos mais eficientes |
-| 40 | Planejador | Pode criar "planos de ação" formais |
+| 40 | Planejador | Pode criar "planos de açêo" formais |
 | 60 | Debugger | Identifica falhas em planos |
 | 80 | Arquiteto | Projetos têm estrutura automática |
 
@@ -144,13 +144,13 @@ Cada competência desbloqueia habilidades específicas em certos níveis:
 
 | Nível | Habilidade | Efeito |
 |-------|------------|--------|
-| 10 | Consciência | Aviso quando ação pode ter consequência ética |
+| 10 | Consciência | Aviso quando açêo pode ter consequência ética |
 | 25 | Privacidade | Opções de proteger dados de NPCs |
 | 40 | Responsabilidade | Bônus de energia com ARIA |
 | 60 | Mentor | Pode "ensinar" NPCs sobre ética |
-| 80 | Guardião | Pode reverter algumas consequências negativas |
+| 80 | Guardiêo | Pode reverter algumas consequências negativas |
 
-#### Colaboração
+#### Colaboraçêo
 
 | Nível | Habilidade | Efeito |
 |-------|------------|--------|
@@ -164,9 +164,9 @@ Cada competência desbloqueia habilidades específicas em certos níveis:
 
 ## 3. Sistema de Missões
 
-### 3.1 Estrutura de Missão
+### 3.1 Estrutura de Missêo
 
-Cada missão segue uma estrutura modular:
+Cada missêo segue uma estrutura modular:
 
 ```yaml
 mission:
@@ -187,7 +187,7 @@ mission:
   brief: |
     Teco criou uma máquina para ajudar na colheita, mas ela
     explodiu e destruiu parte do mercado. Ele está desesperado
-    e precisa de ajuda para consertar a situação.
+    e precisa de ajuda para consertar a situaçêo.
 
   # Objetivos
   objectives:
@@ -222,7 +222,7 @@ mission:
         - competency: { type: "logic", delta: +5 }
 
     reimaginar:
-      description: "Propor uma solução completamente diferente"
+      description: "Propor uma soluçêo completamente diferente"
       consequences:
         - flag: "nova_invencao"
         - relationship: { npc: "teco", delta: +15 }
@@ -250,20 +250,20 @@ mission:
 
 ### 3.2 Tipos de Objetivos
 
-| Tipo | Descrição | Exemplo |
+| Tipo | Descriçêo | Exemplo |
 |------|-----------|---------|
 | `dialogue` | Conversar com NPC | Falar com Teco |
 | `interact` | Interagir com objeto | Examinar máquina quebrada |
 | `collect` | Coletar itens | Encontrar 3 engrenagens |
 | `travel` | Ir a um local | Visitar o mercado |
-| `creation` | Criar algo | Escrever plano de ação |
+| `creation` | Criar algo | Escrever plano de açêo |
 | `pitch` | Apresentar ideia | Convencer Dona Rosa |
 | `choice` | Fazer escolha específica | Decidir quem ajudar |
 | `time` | Esperar tempo passar | Voltar no dia seguinte |
 
 ### 3.3 Sistema de Consequências
 
-Toda missão tem consequências que afetam o mundo:
+Toda missêo tem consequências que afetam o mundo:
 
 #### Flags do Mundo
 
@@ -310,35 +310,35 @@ Cada NPC tem um valor de relacionamento com o jogador:
 
 ### 4.1 Conceito
 
-A energia é o recurso que limita o uso de ARIA. Ela representa o "esforço mental" de manter a conexão com o Fluxo.
+A energia é o recurso que limita o uso de ARIA. Ela representa o "esforço mental" de manter a conexêo com o Fluxo.
 
 ### 4.2 Parâmetros
 
-| Parâmetro | Valor | Descrição |
+| Parâmetro | Valor | Descriçêo |
 |-----------|-------|-----------|
 | Máximo | 100 | Energia máxima |
 | Inicial | 100 | Começa cheio |
-| Regeneração passiva | 1/min | Recupera com o tempo |
-| Regeneração ativa | Variável | Ações no jogo recuperam |
+| Regeneraçêo passiva | 1/min | Recupera com o tempo |
+| Regeneraçêo ativa | Variável | Ações no jogo recuperam |
 
 ### 4.3 Custos de ARIA
 
-| Ação | Custo | Descrição |
+| Açêo | Custo | Descriçêo |
 |------|-------|-----------|
-| **Analisar** | 10 | ARIA analisa situação/problema |
+| **Analisar** | 10 | ARIA analisa situaçêo/problema |
 | **Sugerir** | 15 | ARIA oferece alternativas |
 | **Simular** | 20 | ARIA prevê consequências |
 | **Melhorar** | 15 | ARIA ajuda a refinar ideia |
 
 ### 4.4 Formas de Recuperar Energia
 
-| Ação | Energia Ganha | Condição |
+| Açêo | Energia Ganha | Condiçêo |
 |------|---------------|----------|
 | Resolver puzzle | 5-15 | Baseado em dificuldade |
 | Completar objetivo | 5 | Por objetivo |
-| Completar missão | 20-30 | Baseado em tamanho |
+| Completar missêo | 20-30 | Baseado em tamanho |
 | Ajudar NPC | 5 | Sem usar ARIA |
-| Descobrir segredo | 10 | Exploração |
+| Descobrir segredo | 10 | Exploraçêo |
 | Descansar (tempo real) | 1/min | Passivo |
 | Novo dia no jogo | 30 | Reset parcial |
 
@@ -346,14 +346,14 @@ A energia é o recurso que limita o uso de ARIA. Ela representa o "esforço ment
 
 O sistema de energia ensina:
 
-1. **Planejamento:** Não pode usar ARIA para tudo
+1. **Planejamento:** Nêo pode usar ARIA para tudo
 2. **Estratégia:** Guardar energia para momentos importantes
 3. **Autonomia:** Recompensa por resolver sem IA
 4. **Consequências:** Ficar sem energia é inconveniente
 
 ---
 
-## 5. Sistema de Criação
+## 5. Sistema de Criaçêo
 
 ### 5.1 Editor de Ideias
 
@@ -364,20 +364,20 @@ O jogador pode criar "documentos" dentro do jogo para resolver missões.
 | Template | Uso | Estrutura |
 |----------|-----|-----------|
 | **Ideia Livre** | Qualquer coisa | Título + Texto livre |
-| **Plano de Ação** | Missões de planejamento | Problema → Passos → Resultado esperado |
-| **Proposta** | Convencer NPCs | Situação → Proposta → Benefícios |
-| **Análise** | Missões investigativas | Fatos → Hipóteses → Conclusão |
+| **Plano de Açêo** | Missões de planejamento | Problema → Passos → Resultado esperado |
+| **Proposta** | Convencer NPCs | Situaçêo → Proposta → Benefícios |
+| **Análise** | Missões investigativas | Fatos → Hipóteses → Conclusêo |
 | **Projeto** | Criações maiores | Objetivo → Recursos → Etapas → Impacto |
 
 #### Interface do Editor
 
 ```
 ┌─────────────────────────────────────────────────┐
-│ [📝 Nova Criação]  [📂 Minhas Criações]         │
+│ [📝 Nova Criaçêo]  [📂 Minhas Criações]         │
 ├─────────────────────────────────────────────────┤
 │ Título: [________________________]              │
 │                                                 │
-│ Template: [Plano de Ação ▼]                     │
+│ Template: [Plano de Açêo ▼]                     │
 ├─────────────────────────────────────────────────┤
 │ 📌 PROBLEMA                                     │
 │ ┌─────────────────────────────────────────────┐ │
@@ -388,23 +388,23 @@ O jogador pode criar "documentos" dentro do jogo para resolver missões.
 │ ┌─────────────────────────────────────────────┐ │
 │ │ 1. Conversar com líderes de cada lado       │ │
 │ │ 2. Encontrar interesse comum                │ │
-│ │ 3. Organizar reunião conjunta               │ │
+│ │ 3. Organizar reuniêo conjunta               │ │
 │ └─────────────────────────────────────────────┘ │
 │                                                 │
 │ 🎯 RESULTADO ESPERADO                           │
 │ ┌─────────────────────────────────────────────┐ │
-│ │ As pessoas vão colaborar novamente          │ │
+│ │ As pessoas vêo colaborar novamente          │ │
 │ └─────────────────────────────────────────────┘ │
 ├─────────────────────────────────────────────────┤
 │ [💾 Salvar] [🤖 Pedir Ajuda da ARIA] [📤 Submeter] │
 └─────────────────────────────────────────────────┘
 ```
 
-### 5.2 Avaliação de Criações
+### 5.2 Avaliaçêo de Criações
 
-Quando o jogador submete uma criação, ela é avaliada:
+Quando o jogador submete uma criaçêo, ela é avaliada:
 
-#### Critérios de Avaliação
+#### Critérios de Avaliaçêo
 
 | Critério | Peso | O que Avalia |
 |----------|------|--------------|
@@ -415,19 +415,19 @@ Quando o jogador submete uma criação, ela é avaliada:
 
 #### Rubrica de Scoring (1-5)
 
-| Score | Descrição |
+| Score | Descriçêo |
 |-------|-----------|
-| 1 | Incompleto ou não faz sentido |
+| 1 | Incompleto ou nêo faz sentido |
 | 2 | Básico, falta desenvolvimento |
 | 3 | Adequado, cumpre o mínimo |
-| 4 | Bom, mostra reflexão |
+| 4 | Bom, mostra reflexêo |
 | 5 | Excelente, surpreende positivamente |
 
 #### Feedback
 
-O jogador recebe feedback contextualizado (não notas):
+O jogador recebe feedback contextualizado (nêo notas):
 
-> "Seu plano é claro e mostra que você entendeu o problema! A ideia de fazer uma reunião é boa, mas você pensou no que acontece se as pessoas não quiserem vir? Talvez precisemos de algo para atrair elas..."
+> "Seu plano é claro e mostra que você entendeu o problema! A ideia de fazer uma reuniêo é boa, mas você pensou no que acontece se as pessoas nêo quiserem vir? Talvez precisemos de algo para atrair elas..."
 
 ### 5.3 Sistema de Pitch
 
@@ -435,18 +435,18 @@ Em algumas missões, o jogador precisa "apresentar" sua ideia a NPCs.
 
 #### Mecânica de Pitch
 
-1. Jogador seleciona uma criação para apresentar
+1. Jogador seleciona uma criaçêo para apresentar
 2. Escolhe NPC(s) para quem apresentar
 3. Cutscene mostra o pitch acontecendo
 4. NPC reage baseado em:
-   - Qualidade da criação
+   - Qualidade da criaçêo
    - Relacionamento com jogador
    - Alinhamento com valores do NPC
-   - Competência de Comunicação
+   - Competência de Comunicaçêo
 
 #### Resultados Possíveis
 
-| Resultado | Condição | Efeito |
+| Resultado | Condiçêo | Efeito |
 |-----------|----------|--------|
 | **Sucesso Total** | Score alto + bom relacionamento | NPC aceita e ajuda ativamente |
 | **Sucesso** | Score adequado | NPC aceita |
@@ -468,7 +468,7 @@ dialogue:
   nodes:
     - id: "start"
       speaker: "teco"
-      text: "Ah... você é o novo Catalisador, né? Eu sou Teco. Invento coisas... quando elas não explodem."
+      text: "Ah... você é o novo Catalisador, né? Eu sou Teco. Invento coisas... quando elas nêo explodem."
       portrait: "teco_nervoso"
       next: "resposta_1"
 
@@ -489,7 +489,7 @@ dialogue:
 
     - id: "teco_explica"
       speaker: "teco"
-      text: "Bom, às vezes... Mas é assim que se aprende! Você não pode ter medo de errar."
+      text: "Bom, às vezes... Mas é assim que se aprende! Você nêo pode ter medo de errar."
       competency_gain:
         - type: "critical_thinking"
           amount: 1
@@ -503,16 +503,16 @@ Cada escolha de diálogo tem tags que:
 2. Afetam competências
 3. Podem desbloquear branches
 
-| Tag | Descrição | Competência Associada |
+| Tag | Descriçêo | Competência Associada |
 |-----|-----------|----------------------|
 | `curious` | Demonstra curiosidade | Pensamento Crítico |
 | `creative` | Propõe algo novo | Criatividade |
 | `logical` | Usa raciocínio | Lógica |
-| `empathetic` | Mostra empatia | Comunicação |
+| `empathetic` | Mostra empatia | Comunicaçêo |
 | `ethical` | Considera impacto | Ética Digital |
-| `collaborative` | Inclui outros | Colaboração |
+| `collaborative` | Inclui outros | Colaboraçêo |
 | `direct` | Vai direto ao ponto | - |
-| `friendly` | Amigável | Comunicação |
+| `friendly` | Amigável | Comunicaçêo |
 | `skeptical` | Questiona | Pensamento Crítico |
 
 ### 6.3 Condições de Diálogo
@@ -544,28 +544,28 @@ conditions:
 
 ### 7.1 Tipos de Itens
 
-| Tipo | Descrição | Exemplo |
+| Tipo | Descriçêo | Exemplo |
 |------|-----------|---------|
 | **Consumível** | Uso único | Lanche (recupera energia) |
-| **Ferramenta** | Equipável, durável | Caderno (melhor criação) |
+| **Ferramenta** | Equipável, durável | Caderno (melhor criaçêo) |
 | **Colecionável** | Sem uso mecânico | Cristal decorativo |
-| **Quest Item** | Específico de missão | Peça da máquina do Teco |
+| **Quest Item** | Específico de missêo | Peça da máquina do Teco |
 | **Badge** | Conquista | "Primeiro Pitch" |
 
 ### 7.2 Inventário
 
 - **Limite:** 20 slots (expansível)
-- **Organização:** Por categoria
+- **Organizaçêo:** Por categoria
 - **Favoritos:** 4 slots de acesso rápido
 
 ### 7.3 Itens Especiais
 
 | Item | Efeito | Como Obter |
 |------|--------|------------|
-| **Cristal de Foco** | +50 energia | Missão especial |
+| **Cristal de Foco** | +50 energia | Missêo especial |
 | **Caderno do Inventor** | Criações têm bônus | Completar arc do Teco |
 | **Lente da Verdade** | Mostra intenções de NPCs | Nível 60 Pensamento Crítico |
-| **Emblema da Academia** | Acesso a áreas restritas | Progressão da história |
+| **Emblema da Academia** | Acesso a áreas restritas | Progressêo da história |
 
 ---
 
@@ -573,13 +573,13 @@ conditions:
 
 ### 8.1 Moeda: Créditos de Fluxo
 
-Moeda simbólica que representa contribuição para a comunidade.
+Moeda simbólica que representa contribuiçêo para a comunidade.
 
 ### 8.2 Formas de Ganhar
 
-| Ação | Créditos |
+| Açêo | Créditos |
 |------|----------|
-| Completar missão | 50-200 |
+| Completar missêo | 50-200 |
 | Ajudar NPC (side quest) | 20-50 |
 | Vender item | Variável |
 | Descobrir segredo | 30 |
@@ -590,19 +590,19 @@ Moeda simbólica que representa contribuição para a comunidade.
 |------|-------|
 | Consumíveis | 10-30 |
 | Ferramentas | 50-200 |
-| Customização | 20-100 |
+| Customizaçêo | 20-100 |
 | Acesso a áreas | 100+ |
 
 ### 8.4 Anti-Grind
 
-O jogo não incentiva farming:
-- Missões são a fonte principal
+O jogo nêo incentiva farming:
+- Missões sêo a fonte principal
 - NPCs têm ofertas limitadas
-- Não há pay-to-win
+- Nêo há pay-to-win
 
 ---
 
-## 9. Mundo e Exploração
+## 9. Mundo e Exploraçêo
 
 ### 9.1 Estrutura do Mundo
 
@@ -630,8 +630,8 @@ NOVA AURORA
 | **Hub** | Central, muitos NPCs, missões | Praça Central |
 | **Funcional** | Serviço específico | Escola (tutorial) |
 | **Residencial** | NPCs importantes, lore | Casa da Vó Lena |
-| **Exploração** | Segredos, puzzles | Floresta Próxima |
-| **Transição** | Conecta áreas | Caminhos |
+| **Exploraçêo** | Segredos, puzzles | Floresta Próxima |
+| **Transiçêo** | Conecta áreas | Caminhos |
 
 ### 9.3 Segredos e Descobertas
 
@@ -640,17 +640,17 @@ O mundo tem segredos escondidos:
 | Tipo | Exemplo | Recompensa |
 |------|---------|------------|
 | **Interativo** | Árvore com buraco | Item escondido |
-| **Observação** | Padrão no chão | Entrada secreta |
+| **Observaçêo** | Padrêo no chêo | Entrada secreta |
 | **Temporal** | Só aparece à noite | NPC misterioso |
-| **Condicional** | Após missão X | Nova área |
+| **Condicional** | Após missêo X | Nova área |
 
 ---
 
-## 10. Progressão Narrativa
+## 10. Progressêo Narrativa
 
 ### 10.1 Ciclo 1: Vila Esperança (MVP)
 
-**Duração estimada:** 3-4 horas
+**Duraçêo estimada:** 3-4 horas
 
 **Arco Principal:**
 1. **O Despertar** - Jogador descobre ser Catalisador
@@ -661,24 +661,24 @@ O mundo tem segredos escondidos:
 
 **Missões:**
 
-| # | Missão | Tipo | Competência Foco |
+| # | Missêo | Tipo | Competência Foco |
 |---|--------|------|------------------|
 | 1 | O Despertar | Tutorial | Todas |
 | 2 | Conhecendo ARIA | Tutorial | Ética Digital |
-| 3 | A Festa Esquecida | Principal | Comunicação |
+| 3 | A Festa Esquecida | Principal | Comunicaçêo |
 | 4 | O Invento de Teco | Principal | Lógica, Criatividade |
 | 5 | Memórias de Vó Lena | Side | Pensamento Crítico |
-| 6 | Ponte Quebrada | Principal | Colaboração |
-| 7 | O Sonho de Rafa | Side | Comunicação |
+| 6 | Ponte Quebrada | Principal | Colaboraçêo |
+| 7 | O Sonho de Rafa | Side | Comunicaçêo |
 | 8 | A Festa da Colheita | Principal | Todas |
-| 9 | O Chamado | Conclusão | - |
+| 9 | O Chamado | Conclusêo | - |
 
 ### 10.2 Desbloqueio de Conteúdo
 
 | Requisito | Desbloqueia |
 |-----------|-------------|
-| Completar missão 1-2 | Vila livre para explorar |
-| Completar missão 4 | Oficina do Teco acessível |
+| Completar missêo 1-2 | Vila livre para explorar |
+| Completar missêo 4 | Oficina do Teco acessível |
 | 20+ em qualquer competência | Primeira habilidade |
 | Completar Ciclo 1 | Acesso ao Ciclo 2 |
 
@@ -693,19 +693,19 @@ O tutorial é integrado à narrativa:
 | Etapa | O que Ensina | Contexto Narrativo |
 |-------|--------------|-------------------|
 | 1 | Movimento | Acordar e explorar quarto |
-| 2 | Interação | Conversar com família |
+| 2 | Interaçêo | Conversar com família |
 | 3 | Diálogo/Escolhas | Encontro com Rafa |
 | 4 | ARIA | Despertar na caverna |
 | 5 | Energia | ARIA explica o Fluxo |
-| 6 | Criação | Primeira missão da escola |
-| 7 | Competências | Feedback após primeira missão |
+| 6 | Criaçêo | Primeira missêo da escola |
+| 7 | Competências | Feedback após primeira missêo |
 
 ### 11.2 Feedback Contínuo
 
 | Tipo | Quando | Como |
 |------|--------|------|
-| **Notificação** | Competência sobe | Toast + som |
-| **Popup** | Habilidade desbloqueada | Modal com explicação |
+| **Notificaçêo** | Competência sobe | Toast + som |
+| **Popup** | Habilidade desbloqueada | Modal com explicaçêo |
 | **ARIA** | Momentos importantes | Diálogo in-game |
 | **Journal** | Sempre disponível | Tela de progresso |
 
@@ -722,17 +722,17 @@ Tooltips aparecem quando:
 
 ## 12. Balanceamento
 
-### 12.1 Tempo por Sessão
+### 12.1 Tempo por Sessêo
 
-**Meta:** 20-45 minutos por sessão
+**Meta:** 20-45 minutos por sessêo
 
 | Atividade | Tempo Médio |
 |-----------|-------------|
-| Missão pequena | 10-15 min |
-| Missão principal | 20-30 min |
-| Exploração livre | 10-20 min |
+| Missêo pequena | 10-15 min |
+| Missêo principal | 20-30 min |
+| Exploraçêo livre | 10-20 min |
 
-### 12.2 Progressão de Competências
+### 12.2 Progressêo de Competências
 
 **Meta:** Jogador atinge nível 40-60 em todas ao final do Ciclo 1
 
@@ -740,14 +740,14 @@ Tooltips aparecem quando:
 |-------------|-------------------------|
 | Criatividade | 8 (missões 2, 4, 6, 7, 8 + criações) |
 | Pensamento Crítico | 6 (missões 3, 5, 6 + diálogos) |
-| Comunicação | 10 (todos os pitches + diálogos) |
+| Comunicaçêo | 10 (todos os pitches + diálogos) |
 | Lógica | 6 (missões 4, 6 + puzzles) |
 | Ética Digital | 5 (uso de ARIA) |
-| Colaboração | 4 (missões 3, 6, 8) |
+| Colaboraçêo | 4 (missões 3, 6, 8) |
 
 ### 12.3 Uso de ARIA
 
-**Meta:** 2-4 usos por missão é ótimo
+**Meta:** 2-4 usos por missêo é ótimo
 
 | Comportamento | Indicador |
 |---------------|-----------|

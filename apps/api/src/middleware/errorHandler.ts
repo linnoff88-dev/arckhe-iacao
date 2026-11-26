@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Error Handler Middleware
+// IAçêo API - Error Handler Middleware
 // ===========================================
 
 import { Request, Response, NextFunction } from 'express';

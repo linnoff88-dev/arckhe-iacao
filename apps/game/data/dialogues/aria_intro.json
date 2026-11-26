@@ -14,7 +14,7 @@
     },
     "explain": {
       "id": "explain",
-      "text": "Estou aqui para te ajudar a pensar, criar e resolver problemas. Mas lembre-se: eu sou uma ferramenta, não a resposta!",
+      "text": "Estou aqui para te ajudar a pensar, criar e resolver problemas. Mas lembre-se: eu sou uma ferramenta, nêo a resposta!",
       "emotion": "informative",
       "next": "energy_explain"
     },
@@ -32,7 +32,7 @@
     },
     "question": {
       "id": "question",
-      "text": "Quer que eu explique melhor como cada ação funciona?",
+      "text": "Quer que eu explique melhor como cada açêo funciona?",
       "choices": [
         {
           "id": "yes_explain",
@@ -41,7 +41,7 @@
         },
         {
           "id": "no_thanks",
-          "text": "Não precisa, entendi!",
+          "text": "Nêo precisa, entendi!",
           "next": "closing_quick"
         },
         {
@@ -53,7 +53,7 @@
     },
     "explain_analyze": {
       "id": "explain_analyze",
-      "text": "ANALISAR: Eu examino uma situação e te ajudo a entender os diferentes aspectos dela. Custa 10 de energia.",
+      "text": "ANALISAR: Eu examino uma situaçêo e te ajudo a entender os diferentes aspectos dela. Custa 10 de energia.",
       "emotion": "informative",
       "next": "explain_suggest"
     },
@@ -77,7 +77,7 @@
     },
     "important_note": {
       "id": "important_note",
-      "text": "Importante: Eu te ajudo a PENSAR, não dou respostas prontas. O aprendizado vem de você!",
+      "text": "Importante: Eu te ajudo a PENSAR, nêo dou respostas prontas. O aprendizado vem de você!",
       "emotion": "serious",
       "next": "closing_full"
     },

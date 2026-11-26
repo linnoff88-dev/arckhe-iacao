@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Database Configuration
+// IAçêo API - Database Configuration
 // ===========================================
 
 import { PrismaClient } from '@prisma/client';

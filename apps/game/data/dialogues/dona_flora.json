@@ -25,7 +25,7 @@
     },
     "friend_options": {
       "id": "friend_options",
-      "text": "Nossa amizade ({relationship_level}) me aquece o coração. O que posso fazer por você hoje?",
+      "text": "Nossa amizade ({relationship_level}) me aquece o coraçêo. O que posso fazer por você hoje?",
       "choices": [
         {
           "id": "secret_story",
@@ -49,7 +49,7 @@
     },
     "secret_story": {
       "id": "secret_story",
-      "text": "Para um amigo tão especial, vou contar algo que poucos sabem... A vila foi construída sobre as ruínas de uma antiga escola de inventores!",
+      "text": "Para um amigo têo especial, vou contar algo que poucos sabem... A vila foi construída sobre as ruínas de uma antiga escola de inventores!",
       "emotion": "excited",
       "effects": [
         {"type": "set_npc_flag", "key": "told_secret", "value": true},
@@ -69,7 +69,7 @@
     },
     "wisdom_deep": {
       "id": "wisdom_deep",
-      "text": "A verdadeira sabedoria não está em ter todas as respostas, mas em saber fazer as perguntas certas. E você, querido, já demonstrou ser muito sábio.",
+      "text": "A verdadeira sabedoria nêo está em ter todas as respostas, mas em saber fazer as perguntas certas. E você, querido, já demonstrou ser muito sábio.",
       "emotion": "wise",
       "competency_effects": {
         "critical_thinking": 2
@@ -78,7 +78,7 @@
     },
     "goodbye_friend": {
       "id": "goodbye_friend",
-      "text": "Que alma gentil! É isso que faz de você alguém tão especial. Volte sempre, meu jovem!",
+      "text": "Que alma gentil! É isso que faz de você alguém têo especial. Volte sempre, meu jovem!",
       "emotion": "touched",
       "competency_effects": {
         "communication": 1
@@ -171,7 +171,7 @@
     },
     "advice_friends_again": {
       "id": "advice_friends_again",
-      "text": "Já conversamos sobre isso antes, lembra? Mas nunca é demais repetir: seja você mesmo, tenha paciência e as amizades verdadeiras virão!",
+      "text": "Já conversamos sobre isso antes, lembra? Mas nunca é demais repetir: seja você mesmo, tenha paciência e as amizades verdadeiras virêo!",
       "emotion": "caring",
       "competency_effects": {
         "communication": 1
@@ -180,7 +180,7 @@
     },
     "advice_friends_response": {
       "id": "advice_friends_response",
-      "text": "A amizade é como uma plantinha - precisa de cuidado, paciência e sinceridade. Seja você mesmo e as amizades certas virão naturalmente.",
+      "text": "A amizade é como uma plantinha - precisa de cuidado, paciência e sinceridade. Seja você mesmo e as amizades certas virêo naturalmente.",
       "emotion": "wise",
       "effects": [
         {"type": "set_flag", "key": "received_advice_friends", "value": true}
@@ -210,7 +210,7 @@
     },
     "advice_difficult_response": {
       "id": "advice_difficult_response",
-      "text": "Coisas difíceis nos fazem crescer. Não tenha medo de pedir ajuda e vá um passo de cada vez. Você é mais capaz do que imagina!",
+      "text": "Coisas difíceis nos fazem crescer. Nêo tenha medo de pedir ajuda e vá um passo de cada vez. Você é mais capaz do que imagina!",
       "emotion": "encouraging",
       "effects": [
         {"type": "set_flag", "key": "received_advice_difficult", "value": true}
@@ -223,13 +223,13 @@
     "greeting_first": {
       "id": "greeting_first",
       "speaker": "Dona Flora",
-      "text": "Olá, jovem! Não me lembro de ter visto você por aqui antes. Como se chama?",
+      "text": "Olá, jovem! Nêo me lembro de ter visto você por aqui antes. Como se chama?",
       "emotion": "curious",
       "next": "introduce"
     },
     "introduce": {
       "id": "introduce",
-      "text": "Ah, {player_name}! Que nome bonito. Eu sou Dona Flora, a guardiã das histórias de Vila Esperança.",
+      "text": "Ah, {player_name}! Que nome bonito. Eu sou Dona Flora, a guardiê das histórias de Vila Esperança.",
       "emotion": "happy",
       "next": "wisdom"
     },
@@ -284,7 +284,7 @@
     },
     "response_help": {
       "id": "response_help",
-      "text": "Que coração generoso! As pessoas aqui sempre precisam de uma mãozinha. Você vai fazer muitos amigos!",
+      "text": "Que coraçêo generoso! As pessoas aqui sempre precisam de uma mêozinha. Você vai fazer muitos amigos!",
       "emotion": "touched",
       "effects": [
         {"type": "set_flag", "key": "flora_knows_helper", "value": true},
@@ -294,7 +294,7 @@
     },
     "response_learn": {
       "id": "response_learn",
-      "text": "Um estudante dedicado! Há muito conhecimento espalhado pela vila. A escola e a biblioteca são ótimos lugares para começar!",
+      "text": "Um estudante dedicado! Há muito conhecimento espalhado pela vila. A escola e a biblioteca sêo ótimos lugares para começar!",
       "emotion": "proud",
       "effects": [
         {"type": "set_flag", "key": "flora_knows_learner", "value": true},

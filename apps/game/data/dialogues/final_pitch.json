@@ -8,7 +8,7 @@
     "assembly_start": {
       "id": "assembly_start",
       "speaker": "Dona Flora",
-      "text": "Atenção, moradores de Vila Esperança! Estamos aqui reunidos para decidir o futuro da nossa praça central.",
+      "text": "Atençêo, moradores de Vila Esperança! Estamos aqui reunidos para decidir o futuro da nossa praça central.",
       "emotion": "formal",
       "next": "introduce_speaker"
     },
@@ -26,7 +26,7 @@
     },
     "pitch_start": {
       "id": "pitch_start",
-      "text": "Como você quer começar sua apresentação?",
+      "text": "Como você quer começar sua apresentaçêo?",
       "choices": [
         {
           "id": "start_story",
@@ -81,7 +81,7 @@
       "choices": [
         {
           "id": "emphasize_tradition",
-          "text": "Enfatizar a preservação das tradições",
+          "text": "Enfatizar a preservaçêo das tradições",
           "next": "tradition_response",
           "competency_effects": {
             "civic_responsibility": 2
@@ -172,7 +172,7 @@
     "conclusion_community": {
       "id": "conclusion_community",
       "speaker": "Narrador",
-      "text": "A plateia murmura em aprovação. A ideia de trabalhar juntos ressoa com o espírito da vila.",
+      "text": "A plateia murmura em aprovaçêo. A ideia de trabalhar juntos ressoa com o espírito da vila.",
       "next": "vote"
     },
     "conclusion_creative": {
@@ -184,20 +184,20 @@
     "conclusion_honest": {
       "id": "conclusion_honest",
       "speaker": "Narrador",
-      "text": "Sua honestidade é refrescante. Alguns assentem, apreciando que você não fez promessas vazias.",
+      "text": "Sua honestidade é refrescante. Alguns assentem, apreciando que você nêo fez promessas vazias.",
       "next": "vote"
     },
     "vote": {
       "id": "vote",
       "speaker": "Dona Flora",
-      "text": "Muito bem! Agora, levantamos as mãos. Quem apoia a proposta apresentada?",
+      "text": "Muito bem! Agora, levantamos as mêos. Quem apoia a proposta apresentada?",
       "emotion": "formal",
       "next": "vote_result"
     },
     "vote_result": {
       "id": "vote_result",
       "speaker": "Narrador",
-      "text": "Lentamente, as mãos começam a subir. Primeiro algumas, depois mais e mais, até que a maioria da assembleia está de pé, aplaudindo.",
+      "text": "Lentamente, as mêos começam a subir. Primeiro algumas, depois mais e mais, até que a maioria da assembleia está de pé, aplaudindo.",
       "next": "victory"
     },
     "victory": {

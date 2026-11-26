@@ -22,12 +22,12 @@
     },
     "skeptic_challenge": {
       "id": "skeptic_challenge",
-      "text": "Deixa eu te perguntar uma coisa: por que deveríamos confiar em alguém tão jovem para decidir o futuro da nossa praça?",
+      "text": "Deixa eu te perguntar uma coisa: por que deveríamos confiar em alguém têo jovem para decidir o futuro da nossa praça?",
       "emotion": "challenging",
       "choices": [
         {
           "id": "humble_response",
-          "text": "Não é minha decisão, é da comunidade. Só estou ajudando a ouvir todos.",
+          "text": "Nêo é minha decisêo, é da comunidade. Só estou ajudando a ouvir todos.",
           "next": "response_humble",
           "relationship_points": 5,
           "competency_effects": {
@@ -54,7 +54,7 @@
     },
     "response_humble": {
       "id": "response_humble",
-      "text": "Hmm... isso é... inesperadamente sábio vindo de alguém da sua idade. Você está certo, é uma decisão de todos.",
+      "text": "Hmm... isso é... inesperadamente sábio vindo de alguém da sua idade. Você está certo, é uma decisêo de todos.",
       "emotion": "surprised",
       "effects": [
         {"type": "set_npc_flag", "key": "impressed", "value": true}
@@ -63,7 +63,7 @@
     },
     "response_confident": {
       "id": "response_confident",
-      "text": "Energia não falta em lugar nenhum! O que falta é respeito pela experiência. Vai ter que fazer melhor que isso.",
+      "text": "Energia nêo falta em lugar nenhum! O que falta é respeito pela experiência. Vai ter que fazer melhor que isso.",
       "emotion": "unimpressed",
       "next": "second_chance"
     },
@@ -75,7 +75,7 @@
     },
     "second_chance": {
       "id": "second_chance",
-      "text": "Vou te dar outra chance. Me convença por que sua proposta é boa para TODOS, não só para os jovens.",
+      "text": "Vou te dar outra chance. Me convença por que sua proposta é boa para TODOS, nêo só para os jovens.",
       "emotion": "testing",
       "choices": [
         {
@@ -89,7 +89,7 @@
         },
         {
           "id": "admit_learning",
-          "text": "O senhor tem razão. Preciso pensar melhor nisso.",
+          "text": "O senhor tem razêo. Preciso pensar melhor nisso.",
           "next": "respect_earned",
           "relationship_points": 4
         }
@@ -109,11 +109,11 @@
     },
     "final_choice": {
       "id": "final_choice",
-      "text": "Me promete uma coisa: não importa o que mudar, que a alma da praça continue a mesma?",
+      "text": "Me promete uma coisa: nêo importa o que mudar, que a alma da praça continue a mesma?",
       "choices": [
         {
           "id": "choice_convince",
-          "text": "Prometo! A história e as memórias serão preservadas.",
+          "text": "Prometo! A história e as memórias serêo preservadas.",
           "next": "convinced",
           "relationship_points": 8,
           "competency_effects": {
@@ -123,7 +123,7 @@
         },
         {
           "id": "honest_answer",
-          "text": "Não posso prometer tudo, mas farei o possível.",
+          "text": "Nêo posso prometer tudo, mas farei o possível.",
           "next": "convinced_honest",
           "relationship_points": 6,
           "competency_effects": {
@@ -134,7 +134,7 @@
     },
     "convinced": {
       "id": "convinced",
-      "text": "Você tem um bom coração, jovem. Terei apoiar essa proposta. Mas estarei de olho!",
+      "text": "Você tem um bom coraçêo, jovem. Terei apoiar essa proposta. Mas estarei de olho!",
       "emotion": "accepting",
       "effects": [
         {"type": "set_flag", "key": "antonio_convinced", "value": true},
@@ -170,7 +170,7 @@
     "default_greeting": {
       "id": "default_greeting",
       "speaker": "Seu Antônio",
-      "text": "Mais um jovem querendo mudar tudo... Não tenho tempo para conversa fiada.",
+      "text": "Mais um jovem querendo mudar tudo... Nêo tenho tempo para conversa fiada.",
       "emotion": "grumpy",
       "next": "end"
     }

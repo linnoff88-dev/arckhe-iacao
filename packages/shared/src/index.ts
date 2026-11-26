@@ -1,5 +1,5 @@
 // ===========================================
-// IAção - Shared Types and Utilities
+// IAçêo - Shared Types and Utilities
 // ===========================================
 
 export * from './types';

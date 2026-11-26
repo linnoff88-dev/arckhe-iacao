@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Configuration
+// IAçêo API - Configuration
 // ===========================================
 
 import dotenv from 'dotenv';

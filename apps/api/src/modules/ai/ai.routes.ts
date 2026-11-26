@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - AI (ARIA) Routes
+// IAçêo API - AI (ARIA) Routes
 // ===========================================
 
 import { Router, Request, Response, NextFunction } from 'express';
@@ -126,7 +126,7 @@ function getActionName(action: AIAction): string {
 
 function getActionDescription(action: AIAction): string {
   const descriptions: Record<AIAction, string> = {
-    analyze: 'Examina a situação atual e ajuda a entender diferentes aspectos',
+    analyze: 'Examina a situaçêo atual e ajuda a entender diferentes aspectos',
     suggest: 'Oferece ideias e possibilidades para você considerar',
     simulate: 'Mostra possíveis consequências de uma escolha',
     improve: 'Analisa algo que você criou e sugere melhorias',

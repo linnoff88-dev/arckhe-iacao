@@ -125,7 +125,7 @@
     },
     "teach_invention": {
       "id": "teach_invention",
-      "text": "Massa! O segredo de inventar é não ter medo de errar. Todo erro é um passo pra acertar!",
+      "text": "Massa! O segredo de inventar é nêo ter medo de errar. Todo erro é um passo pra acertar!",
       "emotion": "wise",
       "competency_effects": {
         "creativity": 1,
@@ -135,7 +135,7 @@
     },
     "teach_invention_2": {
       "id": "teach_invention_2",
-      "text": "E sempre anote suas ideias! Eu tenho um caderno cheio delas. A maioria é maluca, mas algumas dão certo!",
+      "text": "E sempre anote suas ideias! Eu tenho um caderno cheio delas. A maioria é maluca, mas algumas dêo certo!",
       "emotion": "excited",
       "next": "end"
     },
@@ -202,7 +202,7 @@
         },
         {
           "id": "choice_unsure",
-          "text": "Ainda não sei bem...",
+          "text": "Ainda nêo sei bem...",
           "next": "response_unsure",
           "relationship_points": 3
         }
@@ -216,7 +216,7 @@
     },
     "response_art": {
       "id": "response_art",
-      "text": "Que legal! A arte é fundamental na invenção. Os melhores inventores são também artistas!",
+      "text": "Que legal! A arte é fundamental na invençêo. Os melhores inventores sêo também artistas!",
       "emotion": "happy",
       "next": "closing"
     },
@@ -228,7 +228,7 @@
     },
     "response_unsure": {
       "id": "response_unsure",
-      "text": "Não tem problema! Explorar é a melhor forma de descobrir. Volte sempre!",
+      "text": "Nêo tem problema! Explorar é a melhor forma de descobrir. Volte sempre!",
       "emotion": "friendly",
       "next": "closing"
     },

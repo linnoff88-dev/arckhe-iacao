@@ -1,6 +1,6 @@
-# IAção - Product Requirements Document (PRD)
+# IAçêo - Product Requirements Document (PRD)
 
-> **Versão:** 1.0
+> **Versêo:** 1.0
 > **Data:** 2025-12-27
 > **Status:** Draft
 
@@ -11,17 +11,17 @@
 ### Goals
 
 - Criar um RPG educacional que seja genuinamente divertido como um game comercial
-- Ensinar competências do século XXI (criatividade, pensamento crítico, comunicação, lógica, ética digital, colaboração) através de gameplay
+- Ensinar competências do século XXI (criatividade, pensamento crítico, comunicaçêo, lógica, ética digital, colaboraçêo) através de gameplay
 - Implementar IA como recurso estratégico e limitado, ensinando uso consciente
 - Avaliar jogadores sem provas tradicionais, através de análise de decisões e soluções
 - Fornecer visibilidade real de progresso para educadores e pais
-- Lançar MVP funcional para validação com público-alvo
+- Lançar MVP funcional para validaçêo com público-alvo
 
 ### Background Context
 
-O mercado de games educacionais está saturado de "LMS disfarçados" — plataformas que usam gamificação superficial (pontos, badges, rankings) sem criar engajamento real. Crianças jogam por obrigação, não por prazer, e o aprendizado não se traduz em competências aplicáveis.
+O mercado de games educacionais está saturado de "LMS disfarçados" — plataformas que usam gamificaçêo superficial (pontos, badges, rankings) sem criar engajamento real. Crianças jogam por obrigaçêo, nêo por prazer, e o aprendizado nêo se traduz em competências aplicáveis.
 
-Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, mas sem orientação sobre uso ético e consciente. IAção resolve ambos os problemas: cria uma experiência de jogo genuína onde a IA é uma ferramenta poderosa mas limitada, e o aprendizado acontece naturalmente através de resolução de problemas e criação.
+Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, mas sem orientaçêo sobre uso ético e consciente. IAçêo resolve ambos os problemas: cria uma experiência de jogo genuína onde a IA é uma ferramenta poderosa mas limitada, e o aprendizado acontece naturalmente através de resoluçêo de problemas e criaçêo.
 
 ### Change Log
 
@@ -37,16 +37,16 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 
 #### Core Game Systems
 
-- **FR1:** O sistema deve permitir criação e customização de personagem (nome, aparência, background)
+- **FR1:** O sistema deve permitir criaçêo e customizaçêo de personagem (nome, aparência, background)
 - **FR2:** O sistema deve implementar um mundo 2D/2.5D navegável com áreas distintas
-- **FR3:** O sistema deve suportar interação com NPCs através de sistema de diálogos com escolhas
+- **FR3:** O sistema deve suportar interaçêo com NPCs através de sistema de diálogos com escolhas
 - **FR4:** O sistema deve implementar inventário básico para itens e recursos
 - **FR5:** O sistema deve salvar progresso automaticamente e permitir múltiplos saves
 
 #### Sistema de Missões
 
 - **FR6:** O sistema deve apresentar missões com problemas contextualizados sem resposta única correta
-- **FR7:** O sistema deve permitir múltiplos caminhos de solução para cada missão
+- **FR7:** O sistema deve permitir múltiplos caminhos de soluçêo para cada missêo
 - **FR8:** O sistema deve aplicar consequências visíveis no mundo baseadas nas escolhas do jogador
 - **FR9:** O sistema deve trackear decisões do jogador para análise de competências
 - **FR10:** O sistema deve suportar missões sequenciais e paralelas
@@ -56,23 +56,23 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 - **FR11:** O sistema deve implementar IA mentora (ARIA) acessível via interface in-game
 - **FR12:** A IA deve oferecer 4 ações principais: Analisar, Sugerir, Simular, Melhorar
 - **FR13:** Cada uso de IA deve consumir recurso limitado (energia do personagem)
-- **FR14:** O sistema deve implementar rate limiting por sessão/dia
-- **FR15:** A IA deve responder contextualmente baseada na missão atual
+- **FR14:** O sistema deve implementar rate limiting por sessêo/dia
+- **FR15:** A IA deve responder contextualmente baseada na missêo atual
 - **FR16:** O sistema deve logar todos os usos de IA para análise
 
 #### Sistema de Competências
 
-- **FR17:** O sistema deve trackear 6 competências: Criatividade, Pensamento Crítico, Comunicação, Lógica, Ética Digital, Colaboração
-- **FR18:** Competências devem evoluir baseadas em ações e decisões, não XP arbitrário
+- **FR17:** O sistema deve trackear 6 competências: Criatividade, Pensamento Crítico, Comunicaçêo, Lógica, Ética Digital, Colaboraçêo
+- **FR18:** Competências devem evoluir baseadas em ações e decisões, nêo XP arbitrário
 - **FR19:** O sistema deve desbloquear habilidades/opções baseadas em competências
 - **FR20:** O sistema deve gerar perfil de competências visualizável
 
-#### Ferramentas de Criação
+#### Ferramentas de Criaçêo
 
 - **FR21:** O sistema deve oferecer editor simples para criar ideias/projetos
 - **FR22:** O sistema deve permitir "pitch" de soluções para NPCs
 - **FR23:** O sistema deve salvar criações do jogador como portfólio
-- **FR24:** O sistema deve avaliar qualidade das criações para progressão
+- **FR24:** O sistema deve avaliar qualidade das criações para progressêo
 
 #### Dashboard Educador
 
@@ -81,7 +81,7 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 - **FR27:** O sistema deve gerar relatórios exportáveis (PDF)
 - **FR28:** O sistema deve permitir criar "turmas" agrupando jogadores
 
-#### Autenticação e Usuários
+#### Autenticaçêo e Usuários
 
 - **FR29:** O sistema deve suportar login via OAuth (Google, Microsoft)
 - **FR30:** O sistema deve implementar perfis: Jogador, Educador, Responsável
@@ -92,7 +92,7 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 
 #### Performance
 
-- **NFR1:** O jogo deve carregar em menos de 5 segundos em conexão 4G
+- **NFR1:** O jogo deve carregar em menos de 5 segundos em conexêo 4G
 - **NFR2:** O jogo deve manter 60 FPS em hardware médio (Chromebook escolar)
 - **NFR3:** Latência de resposta da IA deve ser < 3 segundos
 - **NFR4:** O sistema deve suportar 1000 usuários simultâneos no MVP
@@ -101,7 +101,7 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 
 - **NFR5:** O sistema deve ser compliant com LGPD
 - **NFR6:** O sistema deve implementar considerações COPPA para menores
-- **NFR7:** Não deve existir chat livre entre jogadores (comunicação mediada)
+- **NFR7:** Nêo deve existir chat livre entre jogadores (comunicaçêo mediada)
 - **NFR8:** Conteúdo gerado por IA deve passar por filtros de segurança
 - **NFR9:** Dados sensíveis devem ser criptografados em repouso e trânsito
 
@@ -109,14 +109,14 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 
 - **NFR10:** O tutorial deve ser completável em < 15 minutos
 - **NFR11:** Controles devem ser intuitivos para jogadores de 9 anos
-- **NFR12:** Interface deve suportar navegação por teclado e mouse
+- **NFR12:** Interface deve suportar navegaçêo por teclado e mouse
 - **NFR13:** Textos devem usar linguagem apropriada para faixa etária
 
 #### Disponibilidade
 
 - **NFR14:** Uptime mínimo de 99% durante horário escolar (7h-18h BRT)
 - **NFR15:** Sistema de backup com recovery < 1 hora
-- **NFR16:** Degradação graciosa quando IA estiver indisponível
+- **NFR16:** Degradaçêo graciosa quando IA estiver indisponível
 
 #### Escalabilidade
 
@@ -129,14 +129,14 @@ Simultaneamente, a IA generativa está sendo adotada massivamente por jovens, ma
 
 ### 3.1 Overall UX Vision
 
-Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valley ou Pokemon, mas com mecânicas educacionais invisíveis. A interface deve ser lúdica, colorida e convidativa, sem parecer "software escolar". ARIA (a IA) deve ser uma presença amigável e não invasiva.
+Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valley ou Pokemon, mas com mecânicas educacionais invisíveis. A interface deve ser lúdica, colorida e convidativa, sem parecer "software escolar". ARIA (a IA) deve ser uma presença amigável e nêo invasiva.
 
 ### 3.2 Key Interaction Paradigms
 
-- **Exploração livre:** Jogador navega pelo mundo usando teclado/mouse ou touch
+- **Exploraçêo livre:** Jogador navega pelo mundo usando teclado/mouse ou touch
 - **Diálogos com escolhas:** Conversas com NPCs apresentam opções que afetam a história
 - **Menus radiais:** Acesso rápido a inventário, competências, ARIA
-- **Drag-and-drop:** Para ferramentas de criação
+- **Drag-and-drop:** Para ferramentas de criaçêo
 - **Feedback visual:** Partículas, animações e sons para ações importantes
 
 ### 3.3 Core Screens and Views
@@ -144,13 +144,13 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 | Tela | Propósito | Prioridade MVP |
 |------|-----------|----------------|
 | Tela de Título | Login, novo jogo, continuar | Essencial |
-| Criação de Personagem | Customização inicial | Essencial |
+| Criaçêo de Personagem | Customizaçêo inicial | Essencial |
 | Mundo do Jogo (HUD) | Gameplay principal | Essencial |
-| Interface ARIA | Interação com IA | Essencial |
+| Interface ARIA | Interaçêo com IA | Essencial |
 | Painel de Competências | Visualizar progresso | Essencial |
 | Inventário | Gerenciar itens | Essencial |
-| Editor de Criação | Criar projetos/ideias | Essencial |
-| Tela de Missão | Briefing e progresso | Essencial |
+| Editor de Criaçêo | Criar projetos/ideias | Essencial |
+| Tela de Missêo | Briefing e progresso | Essencial |
 | Dashboard Educador | Web separado | Essencial |
 | Painel Responsável | Web separado | Fase 2 |
 
@@ -166,8 +166,8 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 ### 3.5 Branding
 
 **Estilo Visual:**
-- Paleta vibrante mas não saturada (tons de azul, verde, laranja)
-- Arte 2D estilizada (inspiração: Celeste, Hollow Knight, mas mais colorido)
+- Paleta vibrante mas nêo saturada (tons de azul, verde, laranja)
+- Arte 2D estilizada (inspiraçêo: Celeste, Hollow Knight, mas mais colorido)
 - Personagens expressivos com animações fluidas
 - UI limpa com bordas arredondadas
 - Tipografia amigável e legível (sans-serif)
@@ -175,7 +175,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Tom:**
 - Esperançoso e empoderador
 - Curioso e exploratório
-- Jovem mas não infantilizado
+- Jovem mas nêo infantilizado
 
 ### 3.6 Target Platforms
 
@@ -203,12 +203,12 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 │   └── /dashboard     # Web app educador (React/Vue)
 ├── /packages
 │   ├── /shared        # Tipos e utilitários compartilhados
-│   └── /ai-client     # SDK para integração com IA
-├── /docs              # Documentação
+│   └── /ai-client     # SDK para integraçêo com IA
+├── /docs              # Documentaçêo
 └── /infrastructure    # IaC (Terraform/Pulumi)
 ```
 
-**Rationale:** Monorepo simplifica gestão de dependências, versionamento e CI/CD para equipe pequena.
+**Rationale:** Monorepo simplifica gestêo de dependências, versionamento e CI/CD para equipe pequena.
 
 ### 4.2 Service Architecture
 
@@ -277,11 +277,11 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 ### 4.4 Additional Technical Assumptions
 
 - **Game Engine:** Godot 4.x com GDScript (priorizar simplicidade)
-- **Backend Language:** TypeScript (Node.js) ou Python (FastAPI) - decisão final com Architect
-- **Database:** PostgreSQL 15+ com extensão pgvector (futuro: embeddings)
+- **Backend Language:** TypeScript (Node.js) ou Python (FastAPI) - decisêo final com Architect
+- **Database:** PostgreSQL 15+ com extensêo pgvector (futuro: embeddings)
 - **Cache:** Redis para sessões e rate limiting
 - **AI Provider:** OpenAI GPT-4o-mini (custo-benefício) ou Claude Haiku
-- **AI Proxy:** Próprio, não usar diretamente do cliente
+- **AI Proxy:** Próprio, nêo usar diretamente do cliente
 - **Hosting:** AWS (ECS/EKS) ou GCP (Cloud Run) com CDN para assets
 - **CI/CD:** GitHub Actions
 - **Monitoring:** Datadog ou Grafana Cloud
@@ -292,7 +292,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 ## 5. Epic List
 
 ### Epic 1: Foundation & Core Infrastructure
-**Goal:** Estabelecer projeto base com autenticação, estrutura do game client, e pipeline de deploy funcional. Entregar "Hello World" jogável.
+**Goal:** Estabelecer projeto base com autenticaçêo, estrutura do game client, e pipeline de deploy funcional. Entregar "Hello World" jogável.
 
 ### Epic 2: World & Navigation
 **Goal:** Implementar mundo navegável com Vila Esperança, NPCs básicos, e sistema de áreas/transições.
@@ -307,16 +307,16 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Goal:** Implementar sistema de missões com objetivos, progresso, múltiplos caminhos, e consequências no mundo.
 
 ### Epic 6: Competency & Progression
-**Goal:** Criar sistema de competências, avaliação invisível, desbloqueio de habilidades, e visualização de progresso.
+**Goal:** Criar sistema de competências, avaliaçêo invisível, desbloqueio de habilidades, e visualizaçêo de progresso.
 
 ### Epic 7: Creation Tools
 **Goal:** Implementar editor de ideias/projetos, sistema de pitch, e portfólio do jogador.
 
 ### Epic 8: Educator Dashboard
-**Goal:** Criar dashboard web para educadores com visão de turmas, progresso por aluno, e relatórios.
+**Goal:** Criar dashboard web para educadores com visêo de turmas, progresso por aluno, e relatórios.
 
 ### Epic 9: MVP Polish & Content
-**Goal:** Finalizar conteúdo do Ciclo 1 (5-10 missões), polish de UX, testes com usuários, e preparação para launch.
+**Goal:** Finalizar conteúdo do Ciclo 1 (5-10 missões), polish de UX, testes com usuários, e preparaçêo para launch.
 
 ---
 
@@ -324,7 +324,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### Epic 1: Foundation & Core Infrastructure
 
-**Goal:** Estabelecer a fundação técnica do projeto com autenticação funcional, estrutura base do game client em Godot, backend operacional, e pipeline CI/CD. Entregar uma versão "Hello World" jogável que prove a stack completa funcionando end-to-end.
+**Goal:** Estabelecer a fundaçêo técnica do projeto com autenticaçêo funcional, estrutura base do game client em Godot, backend operacional, e pipeline CI/CD. Entregar uma versêo "Hello World" jogável que prove a stack completa funcionando end-to-end.
 
 #### Story 1.1: Project Setup & Repository Structure
 
@@ -334,7 +334,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Monorepo criado com estrutura de workspaces (apps/game, apps/api, apps/dashboard)
-2. Configuração de linting (ESLint/Prettier para TS, gdlint para Godot)
+2. Configuraçêo de linting (ESLint/Prettier para TS, gdlint para Godot)
 3. Git hooks configurados (pre-commit, pre-push)
 4. README com instruções de setup local
 5. .env.example com variáveis necessárias
@@ -353,7 +353,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 2. Testes automatizados executam em cada PR
 3. Build do game Godot para web funcionando
 4. Deploy automático para ambiente de staging
-5. Proteção de branch main (requer PR aprovado)
+5. Proteçêo de branch main (requer PR aprovado)
 
 ---
 
@@ -366,10 +366,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. API Node.js/Python configurada com framework escolhido
 2. Health check endpoint funcionando (/health)
-3. Conexão com PostgreSQL configurada
+3. Conexêo com PostgreSQL configurada
 4. Migrations setup funcionando
 5. Logging estruturado implementado
-6. Documentação OpenAPI básica
+6. Documentaçêo OpenAPI básica
 
 ---
 
@@ -385,7 +385,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 3. JWT tokens para sessões
 4. Refresh token rotation implementado
 5. Logout funcional
-6. Proteção CSRF implementada
+6. Proteçêo CSRF implementada
 
 ---
 
@@ -399,7 +399,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Projeto Godot 4.x configurado
 2. Export para HTML5/WebAssembly funcionando
 3. Tela de título básica com logo
-4. Conexão com backend API funcionando
+4. Conexêo com backend API funcionando
 5. Login via OAuth redirecionando corretamente
 6. Build size < 50MB
 
@@ -436,7 +436,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 2. Tilemap do hub central (Praça) implementado
 3. Sistema de camadas (ground, objects, above-player)
 4. Colisões configuradas corretamente
-5. Iluminação básica funcionando
+5. Iluminaçêo básica funcionando
 
 ---
 
@@ -450,7 +450,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Sprite de personagem com animações (idle, walk 4 direções)
 2. Movimento responsivo via teclado (WASD/arrows)
 3. Movimento via mouse/touch (click-to-move)
-4. Colisão com objetos funcionando
+4. Colisêo com objetos funcionando
 5. Velocidade de movimento balanceada
 6. Câmera seguindo o jogador suavemente
 
@@ -463,7 +463,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** the world feels connected.
 
 **Acceptance Criteria:**
-1. Sistema de transição entre cenas implementado
+1. Sistema de transiçêo entre cenas implementado
 2. Fade in/out durante transições
 3. Spawn points configuráveis por entrada
 4. Loading assíncrono sem travamentos
@@ -478,10 +478,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** the environment feels alive.
 
 **Acceptance Criteria:**
-1. Sistema de interação (tecla E ou click)
+1. Sistema de interaçêo (tecla E ou click)
 2. Indicador visual de objetos interativos
 3. Objetos básicos: portas, placas, baús
-4. Feedback sonoro e visual na interação
+4. Feedback sonoro e visual na interaçêo
 5. Sistema extensível para novos tipos de objetos
 
 ---
@@ -503,7 +503,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### Epic 3: Dialogue & Choice System
 
-**Goal:** Implementar sistema de diálogos rico com NPCs, incluindo escolhas significativas que afetam a narrativa e são trackeadas para análise de competências.
+**Goal:** Implementar sistema de diálogos rico com NPCs, incluindo escolhas significativas que afetam a narrativa e sêo trackeadas para análise de competências.
 
 #### Story 3.1: Dialogue UI System
 
@@ -515,9 +515,9 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Caixa de diálogo estilizada no bottom da tela
 2. Retrato do NPC falando
 3. Nome do NPC exibido
-4. Texto com efeito de digitação (typewriter)
+4. Texto com efeito de digitaçêo (typewriter)
 5. Indicador de "continuar" (seta piscando)
-6. Skip de animação de texto (click/space)
+6. Skip de animaçêo de texto (click/space)
 
 ---
 
@@ -545,8 +545,8 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. UI de escolhas com 2-4 opções
-2. Highlight visual da opção selecionada
-3. Seleção via teclado ou mouse
+2. Highlight visual da opçêo selecionada
+3. Seleçêo via teclado ou mouse
 4. Branching de diálogo baseado em escolha
 5. Feedback visual após escolha
 6. Mínimo 2 diálogos com escolhas significativas
@@ -560,7 +560,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** they can affect the game and be analyzed.
 
 **Acceptance Criteria:**
-1. Todas as escolhas são enviadas ao backend
+1. Todas as escolhas sêo enviadas ao backend
 2. Tabela de choice_logs no banco
 3. Timestamp e contexto salvos
 4. Escolhas recuperadas ao carregar save
@@ -578,7 +578,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. NPCs referenciam escolhas anteriores em diálogos
 2. Diálogos mudam baseados no estado do mundo
-3. NPCs têm estados (não falou, falou, resolveu problema)
+3. NPCs têm estados (nêo falou, falou, resolveu problema)
 4. Indicador visual de NPC com novidade
 5. Sistema de relationship/reputation básico
 
@@ -595,12 +595,12 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** I can get help when needed.
 
 **Acceptance Criteria:**
-1. Botão/hotkey para abrir interface ARIA
+1. Botêo/hotkey para abrir interface ARIA
 2. ARIA aparece como overlay flutuante
-3. Animação de entrada/saída suave
+3. Animaçêo de entrada/saída suave
 4. Barra de energia visível
 5. 4 ações disponíveis como botões
-6. Descrição de cada ação ao hover
+6. Descriçêo de cada açêo ao hover
 
 ---
 
@@ -612,7 +612,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Endpoint /api/ai/query implementado
-2. Integração com OpenAI ou Anthropic API
+2. Integraçêo com OpenAI ou Anthropic API
 3. Rate limiting por usuário (X calls/hora)
 4. Timeout handling (max 10s)
 5. Fallback para respostas pré-definidas
@@ -628,7 +628,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. System prompt define personalidade ARIA
-2. Contexto da missão atual incluído
+2. Contexto da missêo atual incluído
 3. Histórico recente de conversa incluído
 4. Inventário/competências do jogador incluídos
 5. Prompts limitam escopo de resposta
@@ -643,12 +643,12 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** I can use her strategically.
 
 **Acceptance Criteria:**
-1. **Analisar:** ARIA analisa situação/problema atual
+1. **Analisar:** ARIA analisa situaçêo/problema atual
 2. **Sugerir:** ARIA oferece alternativas de abordagem
-3. **Simular:** ARIA prevê consequências de uma ação
+3. **Simular:** ARIA prevê consequências de uma açêo
 4. **Melhorar:** ARIA ajuda a refinar uma ideia
-5. Cada ação tem custo de energia diferente
-6. Respostas são apresentadas de forma narrativa (in-character)
+5. Cada açêo tem custo de energia diferente
+6. Respostas sêo apresentadas de forma narrativa (in-character)
 
 ---
 
@@ -661,8 +661,8 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. Barra de energia (0-100)
 2. Custos: Analisar=10, Sugerir=15, Simular=20, Melhorar=15
-3. Regeneração passiva (1/minuto)
-4. Regeneração por ações no jogo (resolver problemas)
+3. Regeneraçêo passiva (1/minuto)
+4. Regeneraçêo por ações no jogo (resolver problemas)
 5. Feedback visual quando energia insuficiente
 6. Energia persiste entre sessões
 
@@ -676,7 +676,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Filtro de input (bloqueio de prompts maliciosos)
-2. Filtro de output (moderação de respostas)
+2. Filtro de output (moderaçêo de respostas)
 3. Lista de palavras/tópicos bloqueados
 4. Fallback para resposta segura se filtro ativar
 5. Logging de tentativas bloqueadas
@@ -686,7 +686,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### Epic 5: Mission System
 
-**Goal:** Criar sistema completo de missões com objetivos, progresso, múltiplos caminhos de solução, e consequências visíveis no mundo.
+**Goal:** Criar sistema completo de missões com objetivos, progresso, múltiplos caminhos de soluçêo, e consequências visíveis no mundo.
 
 #### Story 5.1: Mission Data Structure
 
@@ -695,11 +695,11 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** content creators can add missions easily.
 
 **Acceptance Criteria:**
-1. Schema de missão definido (JSON/YAML)
+1. Schema de missêo definido (JSON/YAML)
 2. Suporte a objetivos múltiplos e opcionais
 3. Suporte a pré-requisitos
 4. Suporte a branches baseadas em abordagem
-5. Validador de missão implementado
+5. Validador de missêo implementado
 6. Mínimo 2 missões exemplo criadas
 
 ---
@@ -714,9 +714,9 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Tela de journal acessível via menu
 2. Lista de missões ativas
 3. Lista de missões concluídas
-4. Detalhes de missão com objetivos
+4. Detalhes de missêo com objetivos
 5. Indicador de progresso por objetivo
-6. Filtros por status/região
+6. Filtros por status/regiêo
 
 ---
 
@@ -731,7 +731,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 2. Tipos de objetivo: falar com NPC, coletar item, fazer escolha, criar algo
 3. Objetivos podem ter contagem (3/5 itens)
 4. Callback de completion por objetivo
-5. Missão completa quando todos os required objectives completam
+5. Missêo completa quando todos os required objectives completam
 6. Sync com backend para persistência
 
 ---
@@ -759,18 +759,18 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** I feel accomplished.
 
 **Acceptance Criteria:**
-1. Tela de conclusão de missão
+1. Tela de conclusêo de missêo
 2. Sumário de escolhas feitas
 3. Competências ganhas mostradas
 4. Itens ganhos mostrados
-5. Efeitos visuais de celebração
-6. Sound design para conclusão
+5. Efeitos visuais de celebraçêo
+6. Sound design para conclusêo
 
 ---
 
 ### Epic 6: Competency & Progression
 
-**Goal:** Implementar sistema de avaliação por competências, tracking invisível de habilidades, desbloqueio de opções baseado em competências, e visualização clara de progresso.
+**Goal:** Implementar sistema de avaliaçêo por competências, tracking invisível de habilidades, desbloqueio de opções baseado em competências, e visualizaçêo clara de progresso.
 
 #### Story 6.1: Competency Data Model
 
@@ -779,7 +779,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** we can analyze player growth.
 
 **Acceptance Criteria:**
-1. 6 competências definidas: Criatividade, Pensamento Crítico, Comunicação, Lógica, Ética Digital, Colaboração
+1. 6 competências definidas: Criatividade, Pensamento Crítico, Comunicaçêo, Lógica, Ética Digital, Colaboraçêo
 2. Cada competência tem nível 0-100
 3. Histórico de mudanças de competência salvo
 4. Eventos que afetam competências mapeados
@@ -798,7 +798,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Decisões mapeadas para competências
 2. Qualidade de criações afeta competências
 3. Uso de IA afeta competências (positivo se estratégico)
-4. Colaboração em missões afeta competência
+4. Colaboraçêo em missões afeta competência
 5. Algoritmo de scoring documentado
 6. Testes unitários para assessment logic
 
@@ -813,10 +813,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. Tela de perfil de competências
 2. Gráfico radar com as 6 competências
-3. Animação de aumento de competência
-4. Histórico de evolução (gráfico de linha)
-5. Comparação com média (opt-in)
-6. Descrição de cada competência
+3. Animaçêo de aumento de competência
+4. Histórico de evoluçêo (gráfico de linha)
+5. Comparaçêo com média (opt-in)
+6. Descriçêo de cada competência
 
 ---
 
@@ -828,7 +828,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Habilidades mapeadas para níveis de competência
-2. Notificação de desbloqueio
+2. Notificaçêo de desbloqueio
 3. Mínimo 2 habilidades por competência
 4. Habilidades afetam gameplay (novas opções de diálogo, ações)
 5. Árvore de habilidades visual
@@ -845,10 +845,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. Endpoint /api/students/{id}/competencies
 2. Endpoint /api/classes/{id}/competencies (agregado)
-3. Autenticação de educador validada
+3. Autenticaçêo de educador validada
 4. Filtros por período
 5. Rate limiting apropriado
-6. Documentação OpenAPI
+6. Documentaçêo OpenAPI
 
 ---
 
@@ -864,9 +864,9 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Editor de texto simples in-game
-2. Suporte a formatação básica (negrito, listas)
-3. Templates de estrutura (problema, solução, impacto)
-4. Autosave durante edição
+2. Suporte a formataçêo básica (negrito, listas)
+3. Templates de estrutura (problema, soluçêo, impacto)
+4. Autosave durante ediçêo
 5. Lista de ideias salvas
 6. Busca em ideias
 
@@ -879,12 +879,12 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** I can progress.
 
 **Acceptance Criteria:**
-1. Botão "Submeter" em missões de criação
-2. Seleção de ideia a submeter
+1. Botêo "Submeter" em missões de criaçêo
+2. Seleçêo de ideia a submeter
 3. Preview antes de submeter
-4. Confirmação de submissão
-5. Criação vinculada à missão
-6. Não pode editar após submissão
+4. Confirmaçêo de submissêo
+5. Criaçêo vinculada à missêo
+6. Nêo pode editar após submissêo
 
 ---
 
@@ -895,12 +895,12 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** we can give feedback and score.
 
 **Acceptance Criteria:**
-1. Prompt de avaliação definido
+1. Prompt de avaliaçêo definido
 2. Critérios: clareza, criatividade, viabilidade, impacto
 3. Score 1-5 por critério
 4. Feedback textual gerado
-5. Avaliação influencia competências
-6. Avaliação salva no banco
+5. Avaliaçêo influencia competências
+6. Avaliaçêo salva no banco
 
 ---
 
@@ -913,9 +913,9 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. NPCs podem pedir pitch
 2. Interface de pitch com tempo limitado
-3. NPC reage ao pitch (aprovação, dúvidas, rejeição)
-4. Qualidade do pitch afeta missão
-5. Competência Comunicação avaliada
+3. NPC reage ao pitch (aprovaçêo, dúvidas, rejeiçêo)
+4. Qualidade do pitch afeta missêo
+5. Competência Comunicaçêo avaliada
 6. Feedback específico do NPC
 
 ---
@@ -930,7 +930,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 1. Tela de portfólio acessível
 2. Lista cronológica de criações
 3. Score e feedback visíveis
-4. Filtros por missão/tipo
+4. Filtros por missêo/tipo
 5. Estatísticas agregadas
 6. Exportável para educador/responsável
 
@@ -938,7 +938,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### Epic 8: Educator Dashboard
 
-**Goal:** Criar aplicação web separada para educadores gerenciarem turmas, visualizarem progresso de alunos, e gerarem relatórios de competências.
+**Goal:** Criar aplicaçêo web separada para educadores gerenciarem turmas, visualizarem progresso de alunos, e gerarem relatórios de competências.
 
 #### Story 8.1: Dashboard Authentication
 
@@ -948,11 +948,11 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **Acceptance Criteria:**
 1. Login via OAuth (Google, Microsoft)
-2. Verificação de papel (educator)
+2. Verificaçêo de papel (educator)
 3. Processo de onboarding para novos educadores
 4. Termos de uso aceitos
 5. Logout funcional
-6. Sessão com timeout apropriado
+6. Sessêo com timeout apropriado
 
 ---
 
@@ -984,7 +984,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 3. Tempo de jogo
 4. Missões completadas
 5. Último acesso
-6. Ordenação e filtros
+6. Ordenaçêo e filtros
 
 ---
 
@@ -1008,10 +1008,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 **As an** educator,
 **I want** to generate reports,
-**so that** I can share with pais/coordenação.
+**so that** I can share with pais/coordenaçêo.
 
 **Acceptance Criteria:**
-1. Seleção de aluno(s) ou turma
+1. Seleçêo de aluno(s) ou turma
 2. Período do relatório
 3. Tipos de relatório (progresso, competências)
 4. Preview em tela
@@ -1022,7 +1022,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### Epic 9: MVP Polish & Content
 
-**Goal:** Finalizar conteúdo jogável do Ciclo 1 com 5-10 missões completas, polish de UX, testes com usuários reais, e preparação para lançamento.
+**Goal:** Finalizar conteúdo jogável do Ciclo 1 com 5-10 missões completas, polish de UX, testes com usuários reais, e preparaçêo para lançamento.
 
 #### Story 9.1: Ciclo 1 Content - Main Quest Line
 
@@ -1052,7 +1052,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 3. Personalidades distintas
 4. Diálogos revisados por qualidade
 5. Vozes placeholder ou sound effects
-6. Animações de expressão
+6. Animações de expressêo
 
 ---
 
@@ -1081,7 +1081,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **Acceptance Criteria:**
 1. Tutorial integrado à narrativa
 2. Tooltips contextuais
-3. Introdução gradual de mecânicas
+3. Introduçêo gradual de mecânicas
 4. Skip option para replays
 5. Checklist de aprendizado
 6. Completável em < 15 min
@@ -1111,10 +1111,10 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 **so that** we can release confidently.
 
 **Acceptance Criteria:**
-1. Ambiente de produção configurado
+1. Ambiente de produçêo configurado
 2. Monitoring e alertas ativos
 3. Backup automatizado testado
-4. Documentação de operação
+4. Documentaçêo de operaçêo
 5. Plano de rollback definido
 6. Landing page/site pronto
 
@@ -1122,7 +1122,7 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ## 7. Checklist Results Report
 
-*(A ser preenchido após execução do PM Checklist)*
+*(A ser preenchido após execuçêo do PM Checklist)*
 
 ---
 
@@ -1130,11 +1130,11 @@ Uma experiência de jogo imersiva que lembra jogos comerciais como Stardew Valle
 
 ### UX Expert Prompt
 
-> "Revise o PRD do IAção e crie o Front-End Specification detalhado. Foque no game client (Godot) e no educator dashboard (React/Vue). Priorize acessibilidade WCAG AA e a experiência mobile-friendly. Use o documento de narrativa para informar o tom visual."
+> "Revise o PRD do IAçêo e crie o Front-End Specification detalhado. Foque no game client (Godot) e no educator dashboard (React/Vue). Priorize acessibilidade WCAG AA e a experiência mobile-friendly. Use o documento de narrativa para informar o tom visual."
 
 ### Architect Prompt
 
-> "Revise o PRD do IAção e crie o documento de Arquitetura Técnica. A stack sugerida é Godot 4 (client), Node.js/TypeScript (backend), PostgreSQL + Redis (dados), e OpenAI/Anthropic (IA). Priorize MVP com monolith modular e serviço de IA separado. Detalhe a integração client-server e o sistema de proxy de IA."
+> "Revise o PRD do IAçêo e crie o documento de Arquitetura Técnica. A stack sugerida é Godot 4 (client), Node.js/TypeScript (backend), PostgreSQL + Redis (dados), e OpenAI/Anthropic (IA). Priorize MVP com monolith modular e serviço de IA separado. Detalhe a integraçêo client-server e o sistema de proxy de IA."
 
 ---
 

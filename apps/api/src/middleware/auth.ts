@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Authentication Middleware
+// IAçêo API - Authentication Middleware
 // ===========================================
 
 import { Request, Response, NextFunction } from 'express';
@@ -45,7 +45,7 @@ export async function requireAuth(
         success: false,
         error: {
           code: 'UNAUTHORIZED',
-          message: 'Token de autenticação não fornecido',
+          message: 'Token de autenticaçêo nêo fornecido',
         },
       });
       return;
@@ -72,7 +72,7 @@ export async function requireAuth(
         success: false,
         error: {
           code: 'USER_NOT_FOUND',
-          message: 'Usuário não encontrado',
+          message: 'Usuário nêo encontrado',
         },
       });
       return;
@@ -103,7 +103,7 @@ export async function requireAuth(
       success: false,
       error: {
         code: 'AUTH_ERROR',
-        message: 'Erro na autenticação',
+        message: 'Erro na autenticaçêo',
       },
     });
   }
@@ -151,7 +151,7 @@ export function requireRole(...roles: Array<'student' | 'teacher' | 'parent' | '
         success: false,
         error: {
           code: 'UNAUTHORIZED',
-          message: 'Autenticação necessária',
+          message: 'Autenticaçêo necessária',
         },
       });
       return;
@@ -162,7 +162,7 @@ export function requireRole(...roles: Array<'student' | 'teacher' | 'parent' | '
         success: false,
         error: {
           code: 'FORBIDDEN',
-          message: 'Permissão insuficiente para esta ação',
+          message: 'Permissêo insuficiente para esta açêo',
         },
       });
       return;

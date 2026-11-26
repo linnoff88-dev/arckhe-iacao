@@ -14,7 +14,7 @@
     },
     "ask_findings": {
       "id": "ask_findings",
-      "text": "Então, o que você descobriu conversando com os moradores? Conseguiu usar a ARIA para analisar?",
+      "text": "Entêo, o que você descobriu conversando com os moradores? Conseguiu usar a ARIA para analisar?",
       "choices": [
         {
           "id": "present_analysis",
@@ -63,7 +63,7 @@
         },
         {
           "id": "proposal_mixed",
-          "text": "Combinar tradição com inovação",
+          "text": "Combinar tradiçêo com inovaçêo",
           "next": "response_mixed",
           "relationship_points": 8,
           "competency_effects": {
@@ -75,7 +75,7 @@
     },
     "response_renovate": {
       "id": "response_renovate",
-      "text": "Respeitar nossa história é muito importante! Os mais velhos vão gostar disso. Mas será que os jovens não ficarão desapontados?",
+      "text": "Respeitar nossa história é muito importante! Os mais velhos vêo gostar disso. Mas será que os jovens nêo ficarêo desapontados?",
       "emotion": "thoughtful",
       "effects": [
         {"type": "set_flag", "key": "proposal_type", "value": "traditional"}
@@ -84,7 +84,7 @@
     },
     "response_modern": {
       "id": "response_modern",
-      "text": "Inovação! O Teco adoraria essa ideia. Mas precisamos pensar nos que valorizam as tradições...",
+      "text": "Inovaçêo! O Teco adoraria essa ideia. Mas precisamos pensar nos que valorizam as tradições...",
       "emotion": "considering",
       "effects": [
         {"type": "set_flag", "key": "proposal_type", "value": "modern"}
@@ -102,7 +102,7 @@
     },
     "challenge": {
       "id": "challenge",
-      "text": "Agora você precisa convencer o Seu Antônio. Ele é muito cético e difícil de convencer. Mas se conseguir a aprovação dele, os outros seguirão.",
+      "text": "Agora você precisa convencer o Seu Antônio. Ele é muito cético e difícil de convencer. Mas se conseguir a aprovaçêo dele, os outros seguirêo.",
       "emotion": "serious",
       "next": "good_luck"
     },
@@ -126,7 +126,7 @@
     },
     "encourage": {
       "id": "encourage",
-      "text": "Sem pressa! Ouvir as pessoas com atenção leva tempo. Volte quando estiver pronto.",
+      "text": "Sem pressa! Ouvir as pessoas com atençêo leva tempo. Volte quando estiver pronto.",
       "emotion": "patient",
       "next": "end"
     }

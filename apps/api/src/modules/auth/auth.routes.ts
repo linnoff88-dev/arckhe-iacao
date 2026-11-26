@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Auth Routes
+// IAçêo API - Auth Routes
 // ===========================================
 
 import { Router, Request, Response } from 'express';
@@ -28,7 +28,7 @@ authRoutes.get('/google', (req, res, next) => {
       success: false,
       error: {
         code: 'OAUTH_NOT_CONFIGURED',
-        message: 'Google OAuth não está configurado',
+        message: 'Google OAuth nêo está configurado',
       },
     } as ApiResponse);
     return;
@@ -46,7 +46,7 @@ authRoutes.get('/google/callback', (req, res, next) => {
     if (err || !result) {
       logger.error({ err }, 'Google OAuth callback error');
       // Redirect to frontend with error
-      const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent(err?.message || 'Erro na autenticação')}`;
+      const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent(err?.message || 'Erro na autenticaçêo')}`;
       return res.redirect(errorUrl);
     }
 
@@ -80,7 +80,7 @@ authRoutes.get('/microsoft', (req, res) => {
       success: false,
       error: {
         code: 'OAUTH_NOT_CONFIGURED',
-        message: 'Microsoft OAuth não está configurado',
+        message: 'Microsoft OAuth nêo está configurado',
       },
     } as ApiResponse);
     return;
@@ -104,7 +104,7 @@ authRoutes.get('/microsoft/callback', async (req, res) => {
   const { code, error } = req.query;
 
   if (error || !code) {
-    const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent(error as string || 'Autenticação cancelada')}`;
+    const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent(error as string || 'Autenticaçêo cancelada')}`;
     return res.redirect(errorUrl);
   }
 
@@ -169,7 +169,7 @@ authRoutes.get('/microsoft/callback', async (req, res) => {
     res.redirect(successUrl);
   } catch (err) {
     logger.error({ err }, 'Microsoft OAuth callback error');
-    const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent('Erro na autenticação Microsoft')}`;
+    const errorUrl = `${config.gameClientUrl}/auth/error?message=${encodeURIComponent('Erro na autenticaçêo Microsoft')}`;
     res.redirect(errorUrl);
   }
 });
@@ -188,7 +188,7 @@ authRoutes.post('/refresh', async (req: Request, res: Response<ApiResponse>) => 
         success: false,
         error: {
           code: 'MISSING_TOKEN',
-          message: 'Refresh token não fornecido',
+          message: 'Refresh token nêo fornecido',
         },
       });
       return;
@@ -258,7 +258,7 @@ authRoutes.get('/me', requireAuth, async (req: Request, res: Response<ApiRespons
         success: false,
         error: {
           code: 'USER_NOT_FOUND',
-          message: 'Usuário não encontrado',
+          message: 'Usuário nêo encontrado',
         },
       });
       return;

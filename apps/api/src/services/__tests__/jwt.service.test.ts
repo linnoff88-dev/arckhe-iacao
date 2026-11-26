@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - JWT Service Tests
+// IAçêo API - JWT Service Tests
 // ===========================================
 
 import { describe, it, expect, beforeAll } from 'vitest';

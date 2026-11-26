@@ -8,13 +8,13 @@
     "intro_problem": {
       "id": "intro_problem",
       "speaker": "Dona Flora",
-      "text": "{player_name}, que bom que você veio! Temos um problema sério na vila que precisa de atenção.",
+      "text": "{player_name}, que bom que você veio! Temos um problema sério na vila que precisa de atençêo.",
       "emotion": "worried",
       "next": "explain_problem"
     },
     "explain_problem": {
       "id": "explain_problem",
-      "text": "A praça central está precisando de melhorias. O coreto está deteriorado, os bancos estão quebrados e o jardim precisa de cuidados.",
+      "text": "A praça central está precisando de melhorias. O coreto está deteriorado, os bancos estêo quebrados e o jardim precisa de cuidados.",
       "emotion": "concerned",
       "next": "community_divided"
     },
@@ -26,7 +26,7 @@
     },
     "ask_help": {
       "id": "ask_help",
-      "text": "Você poderia me ajudar a entender o que os moradores pensam? Talvez possamos encontrar uma solução que agrade a todos.",
+      "text": "Você poderia me ajudar a entender o que os moradores pensam? Talvez possamos encontrar uma soluçêo que agrade a todos.",
       "choices": [
         {
           "id": "accept_help",
@@ -63,7 +63,7 @@
     },
     "give_names": {
       "id": "give_names",
-      "text": "O Teco tem ideias modernas, a Professora Maria pensa na educação, e o Seu João representa os mais velhos. Cada um tem uma perspectiva diferente.",
+      "text": "O Teco tem ideias modernas, a Professora Maria pensa na educaçêo, e o Seu Joêo representa os mais velhos. Cada um tem uma perspectiva diferente.",
       "emotion": "explaining",
       "next": "accept_response"
     },

@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Custom Errors
+// IAçêo API - Custom Errors
 // ===========================================
 
 import { HttpStatus } from './httpStatus';

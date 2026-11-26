@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Passport Configuration
+// IAçêo API - Passport Configuration
 // ===========================================
 
 import passport from 'passport';
@@ -25,7 +25,7 @@ if (config.googleClientId && config.googleClientSecret) {
         try {
           const email = profile.emails?.[0]?.value;
           if (!email) {
-            return done(new Error('Email não disponível no perfil Google'), undefined);
+            return done(new Error('Email nêo disponível no perfil Google'), undefined);
           }
 
           const oauthProfile: OAuthProfile = {

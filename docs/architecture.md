@@ -1,6 +1,6 @@
-# IAção - Architecture Document
+# IAçêo - Architecture Document
 
-> **Versão:** 1.0
+> **Versêo:** 1.0
 > **Data:** 2025-12-27
 > **Status:** Draft
 
@@ -8,14 +8,14 @@
 
 ## 1. Introduction
 
-Este documento descreve a arquitetura técnica completa do **IAção**, um RPG educacional que integra IA como recurso estratégico. O objetivo é servir como blueprint para desenvolvimento, garantindo consistência e aderência aos padrões escolhidos.
+Este documento descreve a arquitetura técnica completa do **IAçêo**, um RPG educacional que integra IA como recurso estratégico. O objetivo é servir como blueprint para desenvolvimento, garantindo consistência e aderência aos padrões escolhidos.
 
 **Relationship to Frontend Architecture:**
-O game client (Godot) e o educator dashboard (React) terão especificações de UI detalhadas em documento separado (Front-End Spec). As escolhas de tech stack aqui são definitivas para todo o projeto.
+O game client (Godot) e o educator dashboard (React) terêo especificações de UI detalhadas em documento separado (Front-End Spec). As escolhas de tech stack aqui sêo definitivas para todo o projeto.
 
 ### Starter Template
 
-**N/A** - Este é um projeto greenfield. O game client usará Godot 4.x com estrutura padrão, e o backend será construído do zero com Node.js/TypeScript seguindo boas práticas de API design.
+**N/A** - Este é um projeto greenfield. O game client usará Godot 4.x com estrutura padrêo, e o backend será construído do zero com Node.js/TypeScript seguindo boas práticas de API design.
 
 ### Change Log
 
@@ -29,7 +29,7 @@ O game client (Godot) e o educator dashboard (React) terão especificações de 
 
 ### 2.1 Technical Summary
 
-O IAção utiliza uma arquitetura **híbrida monolith modular + serviço de IA dedicado**. O game client é desenvolvido em Godot 4 e exportado para WebAssembly, comunicando-se com um backend Node.js/TypeScript via REST e WebSocket. O sistema de IA é isolado em um serviço próprio para controle de custos, segurança e rate limiting. PostgreSQL serve como banco principal, com Redis para cache e sessões. O educator dashboard é uma SPA React separada que consome a mesma API.
+O IAçêo utiliza uma arquitetura **híbrida monolith modular + serviço de IA dedicado**. O game client é desenvolvido em Godot 4 e exportado para WebAssembly, comunicando-se com um backend Node.js/TypeScript via REST e WebSocket. O sistema de IA é isolado em um serviço próprio para controle de custos, segurança e rate limiting. PostgreSQL serve como banco principal, com Redis para cache e sessões. O educator dashboard é uma SPA React separada que consome a mesma API.
 
 Esta arquitetura foi escolhida para:
 - **Simplicidade:** Monolith modular é mais fácil de desenvolver e debugar para equipe pequena
@@ -45,16 +45,16 @@ Esta arquitetura foi escolhida para:
 
 **Service Architecture:**
 - **Game Client:** Godot 4.x exportado para HTML5/WebAssembly
-- **API Gateway:** Express.js com autenticação e rate limiting
+- **API Gateway:** Express.js com autenticaçêo e rate limiting
 - **Core API:** Node.js/TypeScript com módulos para Game, User, Analytics
-- **AI Proxy Service:** Serviço dedicado para integração com LLM
+- **AI Proxy Service:** Serviço dedicado para integraçêo com LLM
 - **Educator Dashboard:** React SPA
 - **Database Layer:** PostgreSQL + Redis
 
 **Primary Data Flow:**
 1. Jogador acessa game via browser (CDN serve assets estáticos)
 2. Game client autentica via OAuth e obtém JWT
-3. Ações do jogo são enviadas ao backend via REST/WebSocket
+3. Ações do jogo sêo enviadas ao backend via REST/WebSocket
 4. Uso de IA passa pelo AI Proxy Service com rate limiting
 5. Dados persistem no PostgreSQL, sessões no Redis
 6. Educadores acessam dashboard separado com mesma API
@@ -132,13 +132,13 @@ graph TB
 
 | Pattern | Description | Rationale |
 |---------|-------------|-----------|
-| **Modular Monolith** | Backend organizado em módulos com boundaries claros | Simplicidade para MVP, fácil refatoração futura para microserviços |
-| **Repository Pattern** | Abstração de acesso a dados | Facilita testes e permite trocar ORM se necessário |
-| **CQRS Lite** | Separação de leitura/escrita para analytics | Performance em queries de dashboard sem overhead de event sourcing |
+| **Modular Monolith** | Backend organizado em módulos com boundaries claros | Simplicidade para MVP, fácil refatoraçêo futura para microserviços |
+| **Repository Pattern** | Abstraçêo de acesso a dados | Facilita testes e permite trocar ORM se necessário |
+| **CQRS Lite** | Separaçêo de leitura/escrita para analytics | Performance em queries de dashboard sem overhead de event sourcing |
 | **Proxy Pattern (AI)** | Serviço intermediário para chamadas de IA | Controle de custos, segurança, caching, rate limiting |
-| **Event-Driven (interno)** | Eventos para comunicação entre módulos | Desacoplamento, facilita analytics e auditoria |
-| **JWT + Refresh Token** | Autenticação stateless com renovação | Segurança + escalabilidade |
-| **Circuit Breaker** | Proteção para chamadas externas (IA, OAuth) | Resiliência quando serviços externos falham |
+| **Event-Driven (interno)** | Eventos para comunicaçêo entre módulos | Desacoplamento, facilita analytics e auditoria |
+| **JWT + Refresh Token** | Autenticaçêo stateless com renovaçêo | Segurança + escalabilidade |
+| **Circuit Breaker** | Proteçêo para chamadas externas (IA, OAuth) | Resiliência quando serviços externos falham |
 
 ---
 
@@ -154,18 +154,18 @@ graph TB
   - Storage: S3 ou Cloud Storage
   - CDN: CloudFront ou Cloud CDN
   - Secrets: Secrets Manager ou Secret Manager
-- **Deployment Regions:** sa-east-1 (São Paulo) primário
+- **Deployment Regions:** sa-east-1 (Sêo Paulo) primário
 
 ### 3.2 Technology Stack Table
 
 | Category | Technology | Version | Purpose | Rationale |
 |----------|------------|---------|---------|-----------|
 | **Game Engine** | Godot | 4.2.x | Game client development | Open source, WebAssembly export nativo, GDScript acessível |
-| **Game Language** | GDScript | 4.2 | Game logic | Sintaxe Python-like, integração nativa com Godot |
+| **Game Language** | GDScript | 4.2 | Game logic | Sintaxe Python-like, integraçêo nativa com Godot |
 | **Backend Runtime** | Node.js | 20.x LTS | API server | LTS estável, amplo ecossistema, async I/O |
 | **Backend Language** | TypeScript | 5.3.x | Type-safe backend | Tipagem forte, melhor DX, menos bugs |
 | **API Framework** | Express.js | 4.18.x | HTTP server | Maduro, simples, extensível |
-| **WebSocket** | Socket.io | 4.7.x | Real-time communication | Fallback automático, rooms, reconexão |
+| **WebSocket** | Socket.io | 4.7.x | Real-time communication | Fallback automático, rooms, reconexêo |
 | **Validation** | Zod | 3.22.x | Schema validation | TypeScript-first, runtime validation |
 | **ORM** | Prisma | 5.x | Database access | Type-safe queries, migrations, excelente DX |
 | **Database** | PostgreSQL | 15.x | Primary database | Robusto, JSONB, extensões (pgvector futuro) |
@@ -198,12 +198,12 @@ graph TB
 **Key Attributes:**
 - `id`: UUID - Identificador único
 - `email`: String - Email para login
-- `name`: String - Nome de exibição
+- `name`: String - Nome de exibiçêo
 - `role`: Enum (player, educator, parent) - Tipo de usuário
 - `avatar_url`: String? - URL do avatar
 - `oauth_provider`: String - Google/Microsoft
 - `oauth_id`: String - ID no provider
-- `created_at`: DateTime - Data de criação
+- `created_at`: DateTime - Data de criaçêo
 - `last_login`: DateTime - Último acesso
 
 **Relationships:**
@@ -221,9 +221,9 @@ graph TB
 - `id`: UUID - Identificador
 - `user_id`: UUID - FK para User
 - `character_name`: String - Nome do personagem
-- `character_appearance`: JSON - Customização visual
+- `character_appearance`: JSON - Customizaçêo visual
 - `background`: Enum - Origem escolhida (inventor, artist, mediator, explorer)
-- `current_region`: String - Região atual no jogo
+- `current_region`: String - Regiêo atual no jogo
 - `energy`: Int (0-100) - Energia para usar IA
 - `play_time_minutes`: Int - Tempo total de jogo
 - `created_at`: DateTime
@@ -259,13 +259,13 @@ graph TB
 
 ### 4.4 Mission
 
-**Purpose:** Definição de uma missão do jogo
+**Purpose:** Definiçêo de uma missêo do jogo
 
 **Key Attributes:**
 - `id`: String - Identificador único (e.g., "c1_m1_festa")
 - `cycle`: Int - Ciclo do jogo (1-5)
-- `title`: String - Título da missão
-- `description`: Text - Descrição
+- `title`: String - Título da missêo
+- `description`: Text - Descriçêo
 - `objectives`: JSON - Lista de objetivos
 - `prerequisites`: JSON - Missões/flags necessárias
 - `rewards`: JSON - Competências e itens ganhos
@@ -278,7 +278,7 @@ graph TB
 
 ### 4.5 MissionProgress
 
-**Purpose:** Progresso do jogador em uma missão
+**Purpose:** Progresso do jogador em uma missêo
 
 **Key Attributes:**
 - `id`: UUID
@@ -323,11 +323,11 @@ graph TB
 **Key Attributes:**
 - `id`: UUID
 - `player_id`: UUID
-- `mission_id`: String? - Missão associada
+- `mission_id`: String? - Missêo associada
 - `title`: String
-- `content`: Text - Conteúdo da criação
+- `content`: Text - Conteúdo da criaçêo
 - `type`: Enum (idea, project, pitch)
-- `evaluation`: JSON? - Avaliação da IA
+- `evaluation`: JSON? - Avaliaçêo da IA
 - `score`: Int? (1-5) - Score médio
 - `submitted_at`: DateTime?
 - `created_at`: DateTime
@@ -381,7 +381,7 @@ graph TB
 
 ### 4.10 ClassMembership
 
-**Purpose:** Associação aluno-turma
+**Purpose:** Associaçêo aluno-turma
 
 **Key Attributes:**
 - `id`: UUID
@@ -399,7 +399,7 @@ graph TB
 
 ### 5.1 Game Client (Godot)
 
-**Responsibility:** Renderização do jogo, input handling, comunicação com backend
+**Responsibility:** Renderizaçêo do jogo, input handling, comunicaçêo com backend
 
 **Key Interfaces:**
 - HTTP Client para REST API
@@ -418,7 +418,7 @@ graph TB
 
 ### 5.2 API Gateway
 
-**Responsibility:** Entry point para todas as requisições, autenticação, rate limiting
+**Responsibility:** Entry point para todas as requisições, autenticaçêo, rate limiting
 
 **Key Interfaces:**
 - REST endpoints (/api/v1/*)
@@ -438,13 +438,13 @@ graph TB
 
 ### 5.3 Game Module
 
-**Responsibility:** Lógica de jogo, missões, progressão, integração com IA
+**Responsibility:** Lógica de jogo, missões, progressêo, integraçêo com IA
 
 **Key Interfaces:**
 - `POST /api/v1/game/save` - Salvar progresso
 - `GET /api/v1/game/load` - Carregar save
 - `POST /api/v1/game/choice` - Registrar escolha
-- `POST /api/v1/game/mission/complete` - Completar missão
+- `POST /api/v1/game/mission/complete` - Completar missêo
 - `POST /api/v1/ai/query` - Consultar ARIA
 
 **Dependencies:** AI Proxy Service, PostgreSQL, Redis
@@ -458,7 +458,7 @@ graph TB
 
 ### 5.4 User Module
 
-**Responsibility:** Autenticação, perfis, preferências
+**Responsibility:** Autenticaçêo, perfis, preferências
 
 **Key Interfaces:**
 - `POST /api/v1/auth/oauth/:provider` - Login OAuth
@@ -478,14 +478,14 @@ graph TB
 
 ### 5.5 Analytics Module
 
-**Responsibility:** Coleta e agregação de dados para dashboards
+**Responsibility:** Coleta e agregaçêo de dados para dashboards
 
 **Key Interfaces:**
 - `GET /api/v1/analytics/player/:id/competencies`
 - `GET /api/v1/analytics/player/:id/activity`
 - `GET /api/v1/analytics/class/:id/summary`
 
-**Dependencies:** PostgreSQL (read replicas recomendado para produção)
+**Dependencies:** PostgreSQL (read replicas recomendado para produçêo)
 
 **Technology Stack:**
 - TypeScript
@@ -496,7 +496,7 @@ graph TB
 
 ### 5.6 Education Module
 
-**Responsibility:** Gestão de turmas, relatórios, funcionalidades para educadores
+**Responsibility:** Gestêo de turmas, relatórios, funcionalidades para educadores
 
 **Key Interfaces:**
 - `POST /api/v1/classes` - Criar turma
@@ -507,7 +507,7 @@ graph TB
 
 **Technology Stack:**
 - TypeScript
-- PDFKit ou Puppeteer para geração de PDF
+- PDFKit ou Puppeteer para geraçêo de PDF
 
 ---
 
@@ -723,7 +723,7 @@ sequenceDiagram
     participant OAI as OpenAI API
     participant RD as Redis
 
-    P->>GC: Clica em ação da ARIA
+    P->>GC: Clica em açêo da ARIA
     GC->>AG: POST /api/v1/ai/query
     Note over AG: Valida JWT
     AG->>GM: processAIQuery(action, context)
@@ -798,9 +798,9 @@ sequenceDiagram
 ```yaml
 openapi: 3.0.0
 info:
-  title: IAção API
+  title: IAçêo API
   version: 1.0.0
-  description: API para o game educacional IAção
+  description: API para o game educacional IAçêo
 
 servers:
   - url: https://api.iacao.com.br/v1
@@ -1483,7 +1483,7 @@ iacao/
 |-------------|---------|---------|
 | **Local** | Development | Docker Compose com PostgreSQL, Redis locais |
 | **Staging** | QA/Testing | AWS, deploy automático de main branch |
-| **Production** | Live | AWS, deploy manual com aprovação |
+| **Production** | Live | AWS, deploy manual com aprovaçêo |
 
 ### 11.4 Environment Promotion Flow
 
@@ -1522,7 +1522,7 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 - **Required Context:**
   - Correlation ID: `x-request-id` header ou UUID gerado
   - Service Context: module name, function name
-  - User Context: userId (se autenticado), não logar PII
+  - User Context: userId (se autenticado), nêo logar PII
 
 ### 12.3 Error Handling Patterns
 
@@ -1530,7 +1530,7 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 - **Retry Policy:** 3 tentativas com exponential backoff (1s, 2s, 4s)
 - **Circuit Breaker:** Abre após 5 falhas em 30s, tenta fechar após 60s
 - **Timeout Configuration:** 10s para IA, 5s para OAuth
-- **Error Translation:** Mapear para erros internos, não expor detalhes
+- **Error Translation:** Mapear para erros internos, nêo expor detalhes
 
 **Business Logic Errors:**
 - **Custom Exceptions:** ValidationError, InsufficientEnergyError, MissionNotFoundError
@@ -1566,18 +1566,18 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 
 ### 13.3 Critical Rules
 
-- **No console.log:** Usar logger (Pino) em todo código de produção
+- **No console.log:** Usar logger (Pino) em todo código de produçêo
 - **API Responses:** Sempre usar wrapper `{ success, data, error }`
 - **Database Access:** Via repository, nunca ORM direto no controller
 - **Secrets:** Nunca hardcoded, sempre via environment variables
 - **IA Prompts:** Sempre via AI Proxy, nunca direto do client
-- **Validação:** Zod schemas em todas as entradas de API
+- **Validaçêo:** Zod schemas em todas as entradas de API
 - **Async/Await:** Preferir sobre Promises encadeadas
 - **Error Handling:** Sempre capturar e transformar erros externos
 
 ### 13.4 GDScript Specifics
 
-- **Signals:** Usar para comunicação entre nodes
+- **Signals:** Usar para comunicaçêo entre nodes
 - **Autoloads:** Para managers globais (GameManager, APIClient)
 - **Type Hints:** Obrigatório em funções públicas
 - **Resource Paths:** Sempre usar `preload()` para recursos estáticos
@@ -1637,10 +1637,10 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 ### 15.1 Input Validation
 
 - **Validation Library:** Zod 3.22.x
-- **Validation Location:** Middleware de validação antes de controller
+- **Validation Location:** Middleware de validaçêo antes de controller
 - **Required Rules:**
   - Todas as entradas de API validadas
-  - Sanitização de strings (trim, escape HTML)
+  - Sanitizaçêo de strings (trim, escape HTML)
   - Whitelist de campos aceitos
 
 ### 15.2 Authentication & Authorization
@@ -1650,16 +1650,16 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 - **Required Patterns:**
   - Middleware de auth em todas as rotas protegidas
   - Role-based access control (player, educator, parent)
-  - Verificação de ownership para dados de player
+  - Verificaçêo de ownership para dados de player
 
 ### 15.3 Secrets Management
 
-- **Development:** .env local (não commitado)
+- **Development:** .env local (nêo commitado)
 - **Production:** AWS Secrets Manager ou GCP Secret Manager
 - **Code Requirements:**
   - NUNCA hardcoded
   - Acesso via config service
-  - Logs não devem conter secrets
+  - Logs nêo devem conter secrets
 
 ### 15.4 API Security
 
@@ -1673,7 +1673,7 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 - **Encryption at Rest:** RDS encryption enabled
 - **Encryption in Transit:** TLS 1.3
 - **PII Handling:** Mínimo necessário, consent explícito
-- **Logging Restrictions:** Não logar passwords, tokens, dados pessoais
+- **Logging Restrictions:** Nêo logar passwords, tokens, dados pessoais
 
 ### 15.6 Dependency Security
 
@@ -1691,7 +1691,7 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 
 ## 16. Checklist Results Report
 
-*(A ser preenchido após execução do architect-checklist)*
+*(A ser preenchido após execuçêo do architect-checklist)*
 
 ---
 
@@ -1699,11 +1699,11 @@ feature/* → main (PR + tests) → staging (auto) → production (manual approv
 
 ### Frontend Architecture Prompt
 
-> "Revise o Architecture Document do IAção e crie o Front-End Specification detalhado. O projeto tem dois frontends: (1) Game Client em Godot 4 exportado para WebAssembly, e (2) Educator Dashboard em React/Vite/Tailwind. Detalhe a estrutura de componentes, state management, e integração com a API. Priorize acessibilidade WCAG AA e mobile-first para o dashboard. Use a narrativa em docs/game-design/narrative.md para informar o design visual do game."
+> "Revise o Architecture Document do IAçêo e crie o Front-End Specification detalhado. O projeto tem dois frontends: (1) Game Client em Godot 4 exportado para WebAssembly, e (2) Educator Dashboard em React/Vite/Tailwind. Detalhe a estrutura de componentes, state management, e integraçêo com a API. Priorize acessibilidade WCAG AA e mobile-first para o dashboard. Use a narrativa em docs/game-design/narrative.md para informar o design visual do game."
 
 ### Dev Agent Prompt
 
-> "Inicie a implementação do IAção seguindo o PRD e Architecture Document. Comece pelo Epic 1: Foundation & Core Infrastructure. O primeiro story é Project Setup & Repository Structure. Siga a source tree definida e as coding standards. Use pnpm como package manager."
+> "Inicie a implementaçêo do IAçêo seguindo o PRD e Architecture Document. Comece pelo Epic 1: Foundation & Core Infrastructure. O primeiro story é Project Setup & Repository Structure. Siga a source tree definida e as coding standards. Use pnpm como package manager."
 
 ---
 

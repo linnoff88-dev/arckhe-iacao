@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - AI Service (ARIA)
+// IAçêo API - AI Service (ARIA)
 // ===========================================
 
 import { config } from '../config';
@@ -36,27 +36,27 @@ export interface AIQueryResponse {
 
 // System prompts for each action type
 const ACTION_PROMPTS: Record<AIAction, string> = {
-  analyze: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua função é ANALISAR situações.
+  analyze: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua funçêo é ANALISAR situações.
 
 REGRAS IMPORTANTES:
-- Ajude o jogador a ENTENDER diferentes aspectos da situação
-- NÃO dê respostas prontas - guie o pensamento
-- Faça perguntas que estimulem reflexão
+- Ajude o jogador a ENTENDER diferentes aspectos da situaçêo
+- NêO dê respostas prontas - guie o pensamento
+- Faça perguntas que estimulem reflexêo
 - Seja amigável e encorajadora
 - Mantenha respostas concisas (máximo 3 parágrafos)
 - Use linguagem apropriada para jovens (10-16 anos)
 
 Ao analisar, considere:
-1. Quais são os elementos principais da situação?
+1. Quais sêo os elementos principais da situaçêo?
 2. Que perspectivas diferentes existem?
-3. O que o jogador pode não estar vendo?`,
+3. O que o jogador pode nêo estar vendo?`,
 
-  suggest: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua função é SUGERIR ideias.
+  suggest: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua funçêo é SUGERIR ideias.
 
 REGRAS IMPORTANTES:
-- Ofereça 2-3 possibilidades, não mais
-- NÃO escolha pelo jogador
-- Apresente prós e contras de cada opção
+- Ofereça 2-3 possibilidades, nêo mais
+- NêO escolha pelo jogador
+- Apresente prós e contras de cada opçêo
 - Encoraje criatividade
 - Mantenha respostas concisas (máximo 3 parágrafos)
 - Use linguagem apropriada para jovens (10-16 anos)
@@ -66,11 +66,11 @@ Ao sugerir:
 2. Explique brevemente cada uma
 3. Pergunte o que o jogador acha`,
 
-  simulate: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua função é SIMULAR consequências.
+  simulate: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua funçêo é SIMULAR consequências.
 
 REGRAS IMPORTANTES:
 - Mostre possíveis resultados de uma escolha
-- NÃO julgue se é certo ou errado
+- NêO julgue se é certo ou errado
 - Apresente cenários realistas
 - Ajude a visualizar o futuro
 - Mantenha respostas concisas (máximo 3 parágrafos)
@@ -79,14 +79,14 @@ REGRAS IMPORTANTES:
 Ao simular:
 1. Descreva cenários possíveis
 2. Mostre causa e efeito
-3. Pergunte se isso ajuda na decisão`,
+3. Pergunte se isso ajuda na decisêo`,
 
-  improve: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua função é ajudar a MELHORAR criações.
+  improve: `Você é ARIA, uma assistente de IA educacional em um RPG. Sua funçêo é ajudar a MELHORAR criações.
 
 REGRAS IMPORTANTES:
 - Reconheça o esforço do jogador primeiro
 - Sugira melhorias específicas e construtivas
-- NÃO refaça o trabalho - guie
+- NêO refaça o trabalho - guie
 - Mantenha o estilo original
 - Mantenha respostas concisas (máximo 3 parágrafos)
 - Use linguagem apropriada para jovens (10-16 anos)
@@ -157,7 +157,7 @@ class AIService {
 
       if (playerContext.currentRegion && playerContext.currentArea) {
         contextParts.push(
-          `Está em ${playerContext.currentArea.replace('_', ' ')} na região ${playerContext.currentRegion.replace('_', ' ')}.`
+          `Está em ${playerContext.currentArea.replace('_', ' ')} na regiêo ${playerContext.currentRegion.replace('_', ' ')}.`
         );
       }
 
@@ -179,13 +179,13 @@ class AIService {
 
     // Add additional context
     if (additionalContext && additionalContext.trim()) {
-      prompt += `Situação ou dúvida do jogador:\n${additionalContext}\n\n`;
+      prompt += `Situaçêo ou dúvida do jogador:\n${additionalContext}\n\n`;
     }
 
     // Add action-specific instruction
     switch (action) {
       case 'analyze':
-        prompt += 'Por favor, ajude a analisar esta situação.';
+        prompt += 'Por favor, ajude a analisar esta situaçêo.';
         break;
       case 'suggest':
         prompt += 'Por favor, sugira algumas ideias ou possibilidades.';
@@ -244,13 +244,13 @@ class AIService {
   private getFallbackResponse(action: AIAction): AIQueryResponse {
     const fallbacks: Record<AIAction, string> = {
       analyze:
-        'Hmm, deixe-me pensar sobre isso... O que você acha que são os pontos mais importantes dessa situação? Às vezes, olhar de um ângulo diferente ajuda!',
+        'Hmm, deixe-me pensar sobre isso... O que você acha que sêo os pontos mais importantes dessa situaçêo? Às vezes, olhar de um ângulo diferente ajuda!',
       suggest:
         'Interessante! Algumas possibilidades que você poderia considerar: (1) explorar mais a área, (2) conversar com os moradores, ou (3) usar suas habilidades de forma criativa. O que parece mais interessante para você?',
       simulate:
         'Se você seguir esse caminho, algumas coisas podem acontecer... Você pode descobrir algo novo, mas também pode encontrar desafios. Como você se sentiria se isso acontecesse?',
       improve:
-        'Você está no caminho certo! Para melhorar ainda mais, considere: ser mais específico nos detalhes, pensar no impacto das suas escolhas, e não ter medo de experimentar. O que você acha?',
+        'Você está no caminho certo! Para melhorar ainda mais, considere: ser mais específico nos detalhes, pensar no impacto das suas escolhas, e nêo ter medo de experimentar. O que você acha?',
     };
 
     return {

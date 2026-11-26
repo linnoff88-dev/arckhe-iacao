@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Local Type Definitions
+// IAçêo API - Local Type Definitions
 // ===========================================
 
 export interface ApiError {

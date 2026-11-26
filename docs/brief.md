@@ -1,6 +1,6 @@
-# Project Brief: IAção
+# Project Brief: IAçêo
 
-> **Versão:** 1.0
+> **Versêo:** 1.0
 > **Data:** 2025-12-27
 > **Status:** Draft
 
@@ -8,11 +8,11 @@
 
 ## Executive Summary
 
-**IAção** é um RPG educacional imersivo que combina a diversão de games comerciais com aprendizado real de competências do século XXI. O jogo utiliza Inteligência Artificial como uma ferramenta estratégica e limitada, ensinando crianças e adolescentes (9-15 anos) a usar IA de forma consciente e ética.
+**IAçêo** é um RPG educacional imersivo que combina a diversêo de games comerciais com aprendizado real de competências do século XXI. O jogo utiliza Inteligência Artificial como uma ferramenta estratégica e limitada, ensinando crianças e adolescentes (9-15 anos) a usar IA de forma consciente e ética.
 
-O problema central que resolvemos: **jogos educacionais tradicionais são chatos e não ensinam de verdade** — são apenas LMS (Learning Management Systems) disfarçados de games. IAção quebra esse paradigma ao criar uma experiência onde o aprendizado acontece naturalmente através de resolução de problemas, tomada de decisão e criação dentro do jogo.
+O problema central que resolvemos: **jogos educacionais tradicionais sêo chatos e nêo ensinam de verdade** — sêo apenas LMS (Learning Management Systems) disfarçados de games. IAçêo quebra esse paradigma ao criar uma experiência onde o aprendizado acontece naturalmente através de resoluçêo de problemas, tomada de decisêo e criaçêo dentro do jogo.
 
-**Proposta de valor única:** Um game onde a IA é um recurso escasso e estratégico (não um chat aberto), e a progressão acontece por competências reais demonstradas, não por XP vazio.
+**Proposta de valor única:** Um game onde a IA é um recurso escasso e estratégico (nêo um chat aberto), e a progressêo acontece por competências reais demonstradas, nêo por XP vazio.
 
 ---
 
@@ -20,39 +20,39 @@ O problema central que resolvemos: **jogos educacionais tradicionais são chatos
 
 ### Estado Atual e Dores
 
-1. **Games educacionais são entediantes**
-   - 90% dos "jogos educacionais" são quizzes disfarçados
-   - Crianças jogam por obrigação, não por prazer
-   - Não existe engajamento real nem retenção
+1. **Games educacionais sêo entediantes**
+   - 90% dos "jogos educacionais" sêo quizzes disfarçados
+   - Crianças jogam por obrigaçêo, nêo por prazer
+   - Nêo existe engajamento real nem retençêo
 
-2. **Educação tradicional não desenvolve competências**
-   - Foco em memorização e provas
-   - Criatividade, pensamento crítico e colaboração são ignorados
-   - Alunos não sabem aplicar conhecimento na prática
+2. **Educaçêo tradicional nêo desenvolve competências**
+   - Foco em memorizaçêo e provas
+   - Criatividade, pensamento crítico e colaboraçêo sêo ignorados
+   - Alunos nêo sabem aplicar conhecimento na prática
 
 3. **IA está sendo usada de forma errada por jovens**
    - ChatGPT usado para "fazer tarefas" sem aprender
    - Nenhum ensino de uso consciente e ético
    - Dependência ao invés de empoderamento
 
-4. **Educadores não têm visibilidade real do progresso**
-   - Notas não refletem competências
-   - Não existe portfólio de habilidades
-   - Avaliação é pontual, não contínua
+4. **Educadores nêo têm visibilidade real do progresso**
+   - Notas nêo refletem competências
+   - Nêo existe portfólio de habilidades
+   - Avaliaçêo é pontual, nêo contínua
 
 ### Impacto
 
-- Geração inteira crescendo sem competências essenciais
+- Geraçêo inteira crescendo sem competências essenciais
 - Uso irresponsável de IA criando dependência
 - Desengajamento escolar crescente
 - Gap entre o que a escola ensina e o que o mercado exige
 
 ### Por que soluções existentes falham
 
-| Solução | Por que falha |
+| Soluçêo | Por que falha |
 |---------|---------------|
-| Duolingo/Khan Academy | Gamificação superficial, ainda é "aula" |
-| Minecraft Education | Ferramenta, não currículo estruturado |
+| Duolingo/Khan Academy | Gamificaçêo superficial, ainda é "aula" |
+| Minecraft Education | Ferramenta, nêo currículo estruturado |
 | Games comerciais | Divertidos mas sem intencionalidade educacional |
 | LMS tradicionais | Zero engajamento, experiência péssima |
 
@@ -62,31 +62,31 @@ O problema central que resolvemos: **jogos educacionais tradicionais são chatos
 
 ### Conceito Central
 
-IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem que descobre ter a habilidade rara de se conectar com uma IA mentora. Em um mundo fictício cheio de problemas sociais, ambientais e tecnológicos, o jogador deve usar criatividade, pensamento crítico e colaboração para ajudar comunidades — e a IA é uma ferramenta poderosa, mas limitada.
+IAçêo é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem que descobre ter a habilidade rara de se conectar com uma IA mentora. Em um mundo fictício cheio de problemas sociais, ambientais e tecnológicos, o jogador deve usar criatividade, pensamento crítico e colaboraçêo para ajudar comunidades — e a IA é uma ferramenta poderosa, mas limitada.
 
 ### Diferenciais Chave
 
 1. **IA como Recurso Estratégico**
-   - Não é um chat aberto — é uma habilidade especial
+   - Nêo é um chat aberto — é uma habilidade especial
    - Cada uso consome energia/recursos do personagem
    - Ensina uso consciente e intencional
 
-2. **Progressão por Competências Reais**
+2. **Progressêo por Competências Reais**
    - Sem XP vazio ou níveis artificiais
-   - Evolução baseada na qualidade das soluções
+   - Evoluçêo baseada na qualidade das soluções
    - Portfólio automático de realizações
 
-3. **Criação, não Consumo**
+3. **Criaçêo, nêo Consumo**
    - Jogador cria soluções, projetos, apresentações
-   - Ferramentas de criação integradas ao jogo
+   - Ferramentas de criaçêo integradas ao jogo
    - Pitch de ideias como mecânica central
 
-4. **Avaliação Invisível**
+4. **Avaliaçêo Invisível**
    - Sem provas, testes ou quizzes
    - Sistema analisa decisões e soluções
    - Feedback contínuo e personalizado
 
-5. **Diversão Genuína**
+5. **Diversêo Genuína**
    - Narrativa envolvente com plot twists
    - Personagens memoráveis
    - Mundo rico para explorar
@@ -101,23 +101,23 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
 - Idade: 9 a 15 anos
 - Jogadores habituais de games (Roblox, Minecraft, Fortnite)
 - Familiarizados com tecnologia e smartphones
-- Nativos digitais com exposição inicial a IA
+- Nativos digitais com exposiçêo inicial a IA
 
 **Comportamentos Atuais:**
 - Jogam 2-4 horas por dia
 - Usam ChatGPT para tarefas escolares
 - Preferem aprender por vídeos (YouTube) do que por texto
-- Valorizam personalização e expressão
+- Valorizam personalizaçêo e expressêo
 
 **Dores Específicas:**
 - Escola é entediante e desconectada da realidade
 - Querem aprender coisas "úteis de verdade"
-- Sentem pressão por notas, não por aprendizado
-- Não sabem o que querem ser "quando crescer"
+- Sentem pressêo por notas, nêo por aprendizado
+- Nêo sabem o que querem ser "quando crescer"
 
 **Objetivos:**
 - Se divertir (primeiro e mais importante)
-- Sentir que estão evoluindo de verdade
+- Sentir que estêo evoluindo de verdade
 - Criar coisas que possam mostrar aos amigos
 - Descobrir seus talentos e interesses
 
@@ -131,7 +131,7 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
 **Dores:**
 - Dificuldade de engajar alunos
 - Falta de ferramentas para avaliar competências
-- Pressão para inovar sem recursos
+- Pressêo para inovar sem recursos
 
 **Objetivos:**
 - Ver progresso real dos alunos
@@ -147,7 +147,7 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
 
 **Objetivos:**
 - Screen time com propósito
-- Visibilidade do que os filhos estão aprendendo
+- Visibilidade do que os filhos estêo aprendendo
 - Alternativa a games "vazios"
 
 ---
@@ -156,28 +156,28 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
 
 ### Business Objectives
 
-- **Aquisição:** 10.000 jogadores ativos no primeiro ano pós-lançamento
-- **Engajamento:** Tempo médio de sessão > 25 minutos
-- **Retenção:** 40% dos jogadores voltam após 7 dias (D7 retention)
+- **Aquisiçêo:** 10.000 jogadores ativos no primeiro ano pós-lançamento
+- **Engajamento:** Tempo médio de sessêo > 25 minutos
+- **Retençêo:** 40% dos jogadores voltam após 7 dias (D7 retention)
 - **Educacional:** 80% dos educadores reportam valor percebido
 - **Receita:** Modelo sustentável validado (freemium ou B2B2C)
 
 ### User Success Metrics
 
-- Jogadores completam ao menos 1 missão por semana
+- Jogadores completam ao menos 1 missêo por semana
 - 70% dos jogadores criam ao menos 1 projeto original
 - NPS > 50 entre jogadores
 - Pais reportam conversas sobre o jogo em casa
 
 ### Key Performance Indicators (KPIs)
 
-| KPI | Definição | Meta |
+| KPI | Definiçêo | Meta |
 |-----|-----------|------|
 | DAU/MAU | Stickiness do produto | > 25% |
-| Competências Desbloqueadas | Progressão real | Média de 5 por jogador/mês |
-| Uso de IA por Missão | Eficiência do recurso | 2-4 usos por missão |
+| Competências Desbloqueadas | Progressêo real | Média de 5 por jogador/mês |
+| Uso de IA por Missêo | Eficiência do recurso | 2-4 usos por missêo |
 | Projetos Criados | Engajamento criativo | 1+ por jogador/mês |
-| Tempo até Primeira Criação | Onboarding | < 30 minutos |
+| Tempo até Primeira Criaçêo | Onboarding | < 30 minutos |
 
 ---
 
@@ -185,19 +185,19 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
 
 ### Core Features (Must Have)
 
-1. **Sistema de Criação de Personagem**
-   - Customização visual básica
+1. **Sistema de Criaçêo de Personagem**
+   - Customizaçêo visual básica
    - Escolha de origem/background
    - Tutorial integrado à narrativa
 
-2. **Mundo Inicial (1 Região)**
+2. **Mundo Inicial (1 Regiêo)**
    - Uma cidade com 3-5 áreas exploráveis
    - 10-15 NPCs com diálogos
    - Ambiente visualmente rico
 
 3. **Sistema de Missões (5-10 missões)**
    - Problemas contextualizados
-   - Múltiplos caminhos de solução
+   - Múltiplos caminhos de soluçêo
    - Consequências visíveis no mundo
 
 4. **IA Mentora (Funcionalidade Core)**
@@ -206,40 +206,40 @@ IAção é um **RPG de mundo aberto** onde o jogador assume o papel de um jovem 
    - Prompts estruturados e seguros
 
 5. **Sistema de Competências**
-   - 6 competências trackadas: Criatividade, Pensamento Crítico, Comunicação, Lógica, Ética Digital, Colaboração
-   - Progressão visível
+   - 6 competências trackadas: Criatividade, Pensamento Crítico, Comunicaçêo, Lógica, Ética Digital, Colaboraçêo
+   - Progressêo visível
    - Desbloqueio de habilidades
 
-6. **Ferramentas de Criação Básicas**
+6. **Ferramentas de Criaçêo Básicas**
    - Editor de ideias/projetos simples
-   - Sistema de pitch (apresentar solução)
+   - Sistema de pitch (apresentar soluçêo)
    - Salvamento de criações
 
 7. **Dashboard para Educadores**
-   - Visão de progresso por aluno
+   - Visêo de progresso por aluno
    - Relatórios de competências
-   - Exportação básica
+   - Exportaçêo básica
 
 ### Out of Scope for MVP
 
 - Multiplayer/Co-op (Fase 2)
 - Múltiplas regiões/mundos
-- Customização avançada de personagem
+- Customizaçêo avançada de personagem
 - Economia virtual complexa
-- Integração com LMS externos
-- Versão mobile nativa
+- Integraçêo com LMS externos
+- Versêo mobile nativa
 - Modo offline
-- Localização para outros idiomas
-- Sistema de guilds/clãs
+- Localizaçêo para outros idiomas
+- Sistema de guilds/clês
 - Marketplace de criações
 
 ### MVP Success Criteria
 
 O MVP é bem-sucedido se:
-1. Crianças jogam voluntariamente por >20 min sem supervisão
+1. Crianças jogam voluntariamente por >20 min sem supervisêo
 2. Completam ao menos 3 missões sem desistir
-3. Usam a IA de forma estratégica (não spam)
-4. Criam ao menos 1 projeto/solução original
+3. Usam a IA de forma estratégica (nêo spam)
+4. Criam ao menos 1 projeto/soluçêo original
 5. Educadores entendem os relatórios e veem valor
 6. Pais percebem aprendizado nas conversas
 
@@ -252,9 +252,9 @@ O MVP é bem-sucedido se:
 1. **Multiplayer Cooperativo**
    - Missões em grupo (2-4 jogadores)
    - Papéis complementares
-   - Comunicação mediada e segura
+   - Comunicaçêo mediada e segura
 
-2. **Expansão do Mundo**
+2. **Expansêo do Mundo**
    - 2-3 novas regiões temáticas
    - 30+ novas missões
    - Novos tipos de problemas
@@ -266,7 +266,7 @@ O MVP é bem-sucedido se:
 
 4. **IA Avançada**
    - Mais ações disponíveis
-   - Personalização do mentor
+   - Personalizaçêo do mentor
    - Aprendizado adaptativo
 
 ### Long-term Vision (1-2 anos)
@@ -275,13 +275,13 @@ O MVP é bem-sucedido se:
 - **Currículo Alinhado:** Missões mapeadas para BNCC e competências do século XXI
 - **UGC (User Generated Content):** Jogadores e educadores criam missões
 - **Certificações:** Portfólio reconhecido por instituições
-- **Expansão Internacional:** Localização para espanhol e inglês
+- **Expansêo Internacional:** Localizaçêo para espanhol e inglês
 
 ### Expansion Opportunities
 
-- Parcerias com secretarias de educação
-- Versão enterprise para escolas
-- Licenciamento de tecnologia de avaliação
+- Parcerias com secretarias de educaçêo
+- Versêo enterprise para escolas
+- Licenciamento de tecnologia de avaliaçêo
 - Spin-offs para nichos (STEM, idiomas, etc.)
 - Conteúdo patrocinado por empresas (carreiras)
 
@@ -346,7 +346,7 @@ O MVP é bem-sucedido se:
 - Escolas têm interesse em ferramentas inovadoras
 - Pais valorizam "screen time educacional"
 - Modelo freemium ou B2B2C será viável
-- APIs de IA continuarão acessíveis e com custo razoável
+- APIs de IA continuarêo acessíveis e com custo razoável
 - Godot 4 web export é suficientemente estável
 
 ---
@@ -355,28 +355,28 @@ O MVP é bem-sucedido se:
 
 ### Key Risks
 
-| Risco | Impacto | Mitigação |
+| Risco | Impacto | Mitigaçêo |
 |-------|---------|-----------|
 | **Custo de IA muito alto** | Inviabiliza modelo de negócio | Rate limiting agressivo, cache de respostas, modelos menores |
-| **Game não é divertido o suficiente** | Sem adoção | Testes com crianças desde o início, game designer experiente |
+| **Game nêo é divertido o suficiente** | Sem adoçêo | Testes com crianças desde o início, game designer experiente |
 | **Complexidade técnica** | Atraso no MVP | Escopo mínimo, arquitetura simples |
-| **Regulação de IA para menores** | Compliance | LGPD desde o dia 1, sem dados sensíveis |
-| **Adoção por escolas** | B2B2C não funciona | Validar com escolas piloto antes de escalar |
+| **Regulaçêo de IA para menores** | Compliance | LGPD desde o dia 1, sem dados sensíveis |
+| **Adoçêo por escolas** | B2B2C nêo funciona | Validar com escolas piloto antes de escalar |
 
 ### Open Questions
 
-- Qual modelo de monetização é mais adequado? (Freemium vs B2B vs híbrido)
-- Como garantir que a IA não dê respostas inadequadas?
+- Qual modelo de monetizaçêo é mais adequado? (Freemium vs B2B vs híbrido)
+- Como garantir que a IA nêo dê respostas inadequadas?
 - Qual é o custo real por usuário ativo?
-- Como medir "diversão" de forma objetiva?
+- Como medir "diversêo" de forma objetiva?
 - Parcerias com editoras de material didático fazem sentido?
 
 ### Areas Needing Further Research
 
 - Benchmark de games educacionais bem-sucedidos (se existem)
-- Regulamentação de IA para menores no Brasil
+- Regulamentaçêo de IA para menores no Brasil
 - Custos reais de infraestrutura para escala
-- Integração com Google Classroom/Microsoft Teams
+- Integraçêo com Google Classroom/Microsoft Teams
 - Testes de usabilidade com público-alvo
 
 ---
@@ -405,7 +405,7 @@ O MVP é bem-sucedido se:
 - BNCC - Base Nacional Comum Curricular
 - Framework de Competências do Século XXI (P21)
 - Godot Engine Documentation
-- LGPD - Lei Geral de Proteção de Dados
+- LGPD - Lei Geral de Proteçêo de Dados
 
 ---
 
@@ -422,7 +422,7 @@ O MVP é bem-sucedido se:
 
 ### PM Handoff
 
-Este Project Brief fornece o contexto completo para o **IAção**. O próximo passo é trabalhar com o Product Manager para criar o PRD (Product Requirements Document) detalhado, transformando esta visão em especificações acionáveis.
+Este Project Brief fornece o contexto completo para o **IAçêo**. O próximo passo é trabalhar com o Product Manager para criar o PRD (Product Requirements Document) detalhado, transformando esta visêo em especificações acionáveis.
 
 ---
 

@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Entry Point
+// IAçêo API - Entry Point
 // ===========================================
 
 import { createApp } from './app';
@@ -11,7 +11,7 @@ async function main() {
     const app = await createApp();
 
     app.listen(config.port, () => {
-      logger.info(`🚀 IAção API running on port ${config.port}`);
+      logger.info(`🚀 IAçêo API running on port ${config.port}`);
       logger.info(`📚 Environment: ${config.nodeEnv}`);
       logger.info(`🔗 API URL: ${config.apiUrl}`);
     });

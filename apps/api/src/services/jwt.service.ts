@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - JWT Service
+// IAçêo API - JWT Service
 // ===========================================
 
 import * as jose from 'jose';

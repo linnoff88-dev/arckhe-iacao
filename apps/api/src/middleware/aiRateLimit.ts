@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - AI Rate Limiting Middleware
+// IAçêo API - AI Rate Limiting Middleware
 // ===========================================
 
 import { Request, Response, NextFunction } from 'express';
@@ -79,7 +79,7 @@ export function aiRateLimit(req: Request, res: Response, next: NextFunction): vo
     logger.warn(`[AIRateLimit] User ${userId} exceeded day limit`);
     res.status(429).json({
       success: false,
-      error: 'Limite diário atingido. Volte amanhã!',
+      error: 'Limite diário atingido. Volte amanhê!',
       retryAfter: 86400,
     });
     return;

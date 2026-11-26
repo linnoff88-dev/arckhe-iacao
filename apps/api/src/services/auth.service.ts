@@ -1,5 +1,5 @@
 // ===========================================
-// IAção API - Auth Service
+// IAçêo API - Auth Service
 // ===========================================
 
 import { prisma } from '../config/database';
@@ -140,7 +140,7 @@ export async function refreshUserTokens(userId: string): Promise<TokenPair> {
   });
 
   if (!user) {
-    throw new ApplicationError('Usuário não encontrado', HttpStatus.NOT_FOUND);
+    throw new ApplicationError('Usuário nêo encontrado', HttpStatus.NOT_FOUND);
   }
 
   if (!user.isActive) {

@@ -2,8 +2,8 @@
   "name": "iacao",
   "version": "0.1.0",
   "private": true,
-  "description": "IAção - Educational RPG with AI Mentor",
-  "author": "IAção Team <inematds@gmail.com>",
+  "description": "IAçêo - Educational RPG with AI Mentor",
+  "author": "IAçêo Team <inematds@gmail.com>",
   "license": "UNLICENSED",
   "scripts": {
     "dev": "pnpm -r --parallel run dev",
