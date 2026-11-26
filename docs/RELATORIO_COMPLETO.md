@@ -68,7 +68,7 @@ O jogador é um **Catalisador** — alguém com a rara habilidade de se conectar
 
 ```bash
 # Clone o repositório
-git clone https://github.com/inematds/IAcao.git
+git clone https://github.com/linnoff88-dev/IAcao.git
 
 # Entre no diretório
 cd IAcao
@@ -650,9 +650,9 @@ pnpm test:e2e
 
 ## Contato
 
-- **Email:** inematds@gmail.com
-- **GitHub:** [@inematds](https://github.com/inematds)
-- **Repositório:** https://github.com/inematds/IAcao
+- **Email:** linnoff88-dev@gmail.com
+- **GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
+- **Repositório:** https://github.com/linnoff88-dev/IAcao
 
 ---
 

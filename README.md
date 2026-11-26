@@ -87,7 +87,7 @@ iacao/
 
 ```bash
 # Clone o repositêÂ³rio
-git clone https://github.com/inematds/IAcao.git
+git clone https://github.com/linnoff88-dev/IAcao.git
 
 # Entre no diretêÂ³rio
 cd IAcao
@@ -143,8 +143,8 @@ pnpm dev
 
 ## ê°Å¸âÅ¾ Contato
 
-- Email: inematds@gmail.com
-- GitHub: [@inematds](https://github.com/inematds)
+- Email: linnoff88-dev@gmail.com
+- GitHub: [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
